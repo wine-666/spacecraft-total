@@ -1,0 +1,173 @@
+{
+  "case_id": "R20_direct_2031_1000_01",
+  "status": "partial",
+  "freeze": false,
+  "solutions": 36,
+  "recommended_count": 0,
+  "source": "轨道组致总体_R4首轮交接_V5.2_部分解/R4轨道组回传_V5.2_部分解/reply/R20_direct_2031_1000_01",
+  "baseline": "R4",
+  "mass_components_kg": {
+    "dry_including_return_mount_and_growth": 1430,
+    "return_propellant": 90.00000000000001,
+    "near_surface_propellant": 20,
+    "xe_at_separation": 545.336021
+  },
+  "mission_constraints": {
+    "anchored_platform_remains": true,
+    "delivery": "earth_ground_recovery",
+    "cycles": 6,
+    "collected_kg": 24.299999999999997,
+    "sample_kg": 5.0,
+    "residue_kg": 19.299999999999997,
+    "carrier_dry_kg": 125,
+    "loaded_capsule_kg": 55,
+    "mount_stays_kg": 20,
+    "carried_excluding_mount_kg": 265.0,
+    "return_departure_kg": 270.0,
+    "held_return_reserve_kg": 4.1484696437792365
+  },
+  "capsule_envelope_mm": [
+    1090,
+    1090,
+    735
+  ],
+  "return_envelope_mm": [
+    1300,
+    1400,
+    1250
+  ],
+  "sampling": {
+    "package_mass_kg": 78,
+    "stowed_size_mm": [
+      880,
+      920,
+      470
+    ],
+    "work_envelope_mm": [
+      880,
+      920,
+      850
+    ],
+    "peak_power_w": 720,
+    "energy_per_cycle_wh": 498.94166666666666,
+    "cycle_duration_h": 1.5,
+    "sample_nominal_kg": 1,
+    "sample_capacity_case_kg": 2,
+    "interface_force_n": [
+      10,
+      0,
+      15
+    ],
+    "interface_moment_nm": [
+      -3.75,
+      -9.25,
+      2.5
+    ],
+    "ground_clearance_mm": 790,
+    "stowed_cg_bus_mm": [
+      169.577,
+      -28.91,
+      -1505.59
+    ],
+    "residue_center_mm": [
+      310,
+      265,
+      -1520
+    ],
+    "residue_kg": 19.3,
+    "feed_per_cycle_kg": 4.05
+  },
+  "time_scale": "TDB",
+  "target_relative_position_goal_km": [
+    80000,
+    0,
+    -60000
+  ],
+  "target_relative_velocity_goal_km_s": [
+    0,
+    0,
+    0
+  ],
+  "departure": {
+    "separation_mass_kg": 2085.336021,
+    "xenon_loaded_kg": 545.336021,
+    "xenon_reserve_kg": 15,
+    "xenon_unusable_kg": null,
+    "xenon_after_rendezvous_used_kg": null,
+    "other_xenon_remaining_kg": null,
+    "near_surface_chemical_loaded_kg": 20,
+    "engine_on_time_s": 61971115.227814,
+    "minimum_generation_while_thrusting_w": 3432.6658107502335,
+    "launch_utc": null,
+    "separation_tdb": "2031-11-04T22:55:40.028",
+    "rendezvous_tdb": "2034-07-31T22:55:40.028",
+    "separation_utc": "2031-11-04T22:54:30.844Z"
+  },
+  "outbound_candidate": {
+    "launch_window": null,
+    "c3_km2_s2": 43.16,
+    "allowed_separation_mass_kg": null,
+    "duration_days": 1000,
+    "cruise_consumption_excluding_reserve_kg": 526.6079244490027,
+    "recommended_reserve_kg": 15,
+    "thrust_n": 0.15,
+    "specific_impulse_s": 1800,
+    "full_thrust_electrical_w": 2500,
+    "peak_sun_distance_au": 3.1230637822962026,
+    "arrival_state_km_and_km_s": [
+      276226870.60678405,
+      -297510031.47030705,
+      6413115.116707578,
+      12.07094321769735,
+      14.258222070503347,
+      -0.9974272445252526
+    ]
+  },
+  "frame": "Sun MJ2000Ec",
+  "separation": {
+    "mass_kg": 2085.336021,
+    "cg_mm": [
+      8.095101139577928,
+      -13.753587379287875,
+      78.59998148950596
+    ],
+    "mass_residual_kg": 0.0,
+    "near_surface_propellant_kg": 20
+  },
+  "handoff_before_capture": {
+    "mass_kg": 1558.7280965509972,
+    "cg_mm": [
+      10.829987627317848,
+      -160.29490967760105,
+      223.40018568835632
+    ],
+    "mass_residual_kg": 0.0,
+    "near_surface_propellant_kg": 20
+  },
+  "xe_total_at_handoff_kg": 18.728096550997293,
+  "xe_above_reserve_kg": 3.728096550997293,
+  "ideal_max_delta_v_above_reserve_m_s": 42.26976658283477,
+  "equivalent_dv_m_s": 5137.779518614546,
+  "heat_rejection_headroom_w": 4.527926526700867,
+  "trace": {
+    "samples": 23749,
+    "integrated_xe_kg": 526.6079244611216,
+    "max_trace_error_kg": 1.2118903214286547e-08,
+    "starts": 3,
+    "on_h": 17214.19867472222,
+    "longest_h": 17000.0,
+    "shortest_restart_gap_h": 32.044779444444444,
+    "duty": 0.7172582781134259,
+    "rolling_30d_peak": 1.0,
+    "min_generation_w": 3432.6658107502335,
+    "stress_min_w": 3267.5978464462814,
+    "stress_headroom_w": 222.59784644628144,
+    "continuous_rating_h": null,
+    "lifetime_rating_h": null,
+    "scheduled_shutdown_rule": null
+  },
+  "capture": null,
+  "descent": null,
+  "surface": null,
+  "independent_return": null
+}

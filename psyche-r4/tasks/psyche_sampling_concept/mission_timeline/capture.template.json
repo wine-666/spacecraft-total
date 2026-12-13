@@ -1,0 +1,44 @@
+{
+  "case_id": "R20_direct_2031_1000_01",
+  "phase": "capture",
+  "incoming": {
+    "epoch_tdb": "2034-07-31T22:55:40.028",
+    "frame": "Sun/J2000Ec",
+    "rv": [
+      276226870.60678405,
+      -297510031.47030705,
+      6413115.116707578,
+      12.07094321769735,
+      14.258222070503347,
+      -0.9974272445252526
+    ],
+    "mass_kg": 1558.7280965509974,
+    "usable_wh": 3500.0
+  },
+  "intervals": [
+    {
+      "end_tdb": null,
+      "end_rv": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "event": "capture",
+      "engine": null,
+      "thrust_n": [
+        null,
+        null,
+        null
+      ],
+      "bus_w": null,
+      "gen_w": null,
+      "end_mass_kg": null,
+      "array_normal": null,
+      "attitude_q": null
+    }
+  ],
+  "end_wh": null
+}

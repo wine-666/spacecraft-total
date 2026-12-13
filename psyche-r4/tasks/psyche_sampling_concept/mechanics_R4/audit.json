@@ -1,0 +1,362 @@
+{
+  "integrated": {
+    "mass_kg": 2085.336020999999,
+    "centroid_m": [
+      0.008095101139576575,
+      -0.014959097527388976,
+      0.07848193184873274
+    ],
+    "modal_gram_error": 5.627573784749984e-08,
+    "first_wing_kinetic_fraction": 0.949394689102646,
+    "relative_linear_momentum": 2.170484625733535e-06,
+    "relative_angular_momentum": 6.916001353501405e-07
+  },
+  "uniform_8": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113957782,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 1.341594944026525e-07,
+    "first_wing_kinetic_fraction": 0.9488848566811982,
+    "relative_linear_momentum": 1.0302726998069787e-06,
+    "relative_angular_momentum": 2.1277224653935455e-06
+  },
+  "uniform_16": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113958052,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 8.20342171137245e-08,
+    "first_wing_kinetic_fraction": 0.9477419716962637,
+    "relative_linear_momentum": 5.6787240640048484e-08,
+    "relative_angular_momentum": 5.434835603249005e-06
+  },
+  "uniform_24": {
+    "mass_kg": 2085.336021,
+    "centroid_m": [
+      0.008095101139578368,
+      -0.013753587379287899,
+      0.07859998148950591
+    ],
+    "modal_gram_error": 5.7272506404082435e-08,
+    "first_wing_kinetic_fraction": 0.9472084697231464,
+    "relative_linear_momentum": 2.0767471738607298e-06,
+    "relative_angular_momentum": 1.2286575148303869e-06
+  },
+  "uniform_32": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139582265,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 5.8579921580204086e-08,
+    "first_wing_kinetic_fraction": 0.9469241434973572,
+    "relative_linear_momentum": 1.596150802715654e-07,
+    "relative_angular_momentum": 1.7162484175761081e-06
+  },
+  "uniform_40": {
+    "mass_kg": 2085.336021,
+    "centroid_m": [
+      0.00809510113959366,
+      -0.013753587379287899,
+      0.07859998148950591
+    ],
+    "modal_gram_error": 2.3294757678371525e-08,
+    "first_wing_kinetic_fraction": 0.94675690094943,
+    "relative_linear_momentum": 3.3909005049056215e-06,
+    "relative_angular_momentum": 1.7867061517949675e-06
+  },
+  "uniform_static_prev": {
+    "mass_kg": 90.0,
+    "centroid_m": [
+      6.775000000000018,
+      1.102513142509704e-17,
+      9.938519914450457e-20
+    ],
+    "modal_gram_error": 1.3726776715294875e-07,
+    "first_wing_kinetic_fraction": 0.9999999999999978
+  },
+  "uniform_two_layers": {
+    "mass_kg": 2085.336021,
+    "centroid_m": [
+      0.008095101139584147,
+      -0.013753587379287899,
+      0.07859998148950591
+    ],
+    "modal_gram_error": 1.839588408270032e-07,
+    "first_wing_kinetic_fraction": 0.9475585486707585,
+    "relative_linear_momentum": 1.488308505840915e-06,
+    "relative_angular_momentum": 1.714642841544633e-05
+  },
+  "uniform_static": {
+    "mass_kg": 89.99999999999999,
+    "centroid_m": [
+      6.775000000000035,
+      -8.743006318923109e-17,
+      4.9692599572252297e-20
+    ],
+    "modal_gram_error": 5.629819566088656e-08,
+    "first_wing_kinetic_fraction": 1.000000000000002
+  },
+  "uniform_low": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113958052,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 1.311415731564125e-07,
+    "first_wing_kinetic_fraction": 0.9477422804867636,
+    "relative_linear_momentum": 7.718383562010603e-07,
+    "relative_angular_momentum": 3.9169145626525066e-06
+  },
+  "uniform_high": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113958052,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 1.3628225503659053e-07,
+    "first_wing_kinetic_fraction": 0.947742905714606,
+    "relative_linear_momentum": 2.2316314510907653e-06,
+    "relative_angular_momentum": 7.417187780680429e-07
+  },
+  "uniform_soft": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113958052,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 1.1322184467754681e-07,
+    "first_wing_kinetic_fraction": 0.9532706527391133,
+    "relative_linear_momentum": 5.00354995512983e-08,
+    "relative_angular_momentum": 8.282347447854365e-06
+  },
+  "uniform_locked": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113958052,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 4.454082366822654e-08,
+    "first_wing_kinetic_fraction": 0.9470453087951616,
+    "relative_linear_momentum": 1.0849970554507376e-06,
+    "relative_angular_momentum": 6.22058102178194e-06
+  },
+  "uniform_full_edge": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113958052,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 7.763530351923009e-08,
+    "first_wing_kinetic_fraction": 0.9503966866941367,
+    "relative_linear_momentum": 2.751434083815256e-06,
+    "relative_angular_momentum": 2.2915576971376915e-06
+  },
+  "uniform_handoff": {
+    "mass_kg": 1558.7280965509972,
+    "centroid_m": [
+      0.010829987627321258,
+      -0.16029490967760104,
+      0.22340018568835632
+    ],
+    "modal_gram_error": 6.788629836051996e-08,
+    "first_wing_kinetic_fraction": 0.930409821997078,
+    "relative_linear_momentum": 2.001533821828263e-08,
+    "relative_angular_momentum": 5.293114125298531e-06
+  },
+  "uniform_clamped": {
+    "mass_kg": 89.99999999999999,
+    "centroid_m": [
+      6.774999999999996,
+      9.375216652390212e-17,
+      2.4093381610788992e-21
+    ],
+    "modal_gram_error": 8.274244267525432e-08,
+    "first_wing_kinetic_fraction": 0.9999999999999998
+  },
+  "inboard_8": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139575995,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 7.173715044217488e-08,
+    "first_wing_kinetic_fraction": 0.9517568281011698,
+    "relative_linear_momentum": 2.306593445819078e-06,
+    "relative_angular_momentum": 2.1639737423927708e-07
+  },
+  "inboard_16": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139577657,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 9.638930542621438e-08,
+    "first_wing_kinetic_fraction": 0.9504926864705642,
+    "relative_linear_momentum": 2.431547772371342e-07,
+    "relative_angular_momentum": 4.187761699301273e-06
+  },
+  "inboard_24": {
+    "mass_kg": 2085.336021,
+    "centroid_m": [
+      0.008095101139578013,
+      -0.013753587379287899,
+      0.07859998148950591
+    ],
+    "modal_gram_error": 5.343329645413064e-08,
+    "first_wing_kinetic_fraction": 0.9498992557257615,
+    "relative_linear_momentum": 1.843620446363975e-06,
+    "relative_angular_momentum": 4.0900427879667327e-07
+  },
+  "inboard_32": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139575749,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 7.131988755126883e-08,
+    "first_wing_kinetic_fraction": 0.949581728500576,
+    "relative_linear_momentum": 2.1061538540668702e-06,
+    "relative_angular_momentum": 1.2224983911210475e-06
+  },
+  "inboard_40": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.00809510113957665,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 1.526934187978668e-07,
+    "first_wing_kinetic_fraction": 0.9493955409517747,
+    "relative_linear_momentum": 2.1706270926002694e-06,
+    "relative_angular_momentum": 6.971020936157541e-07
+  },
+  "inboard_static_prev": {
+    "mass_kg": 90.00000000000001,
+    "centroid_m": [
+      6.580555555555591,
+      -6.245004513516505e-18,
+      -2.951439247321651e-20
+    ],
+    "modal_gram_error": 4.723389279703838e-08,
+    "first_wing_kinetic_fraction": 0.9999999999999956
+  },
+  "inboard_two_layers": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139582863,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 6.940167129876329e-08,
+    "first_wing_kinetic_fraction": 0.950296835405926,
+    "relative_linear_momentum": 9.45341992413003e-06,
+    "relative_angular_momentum": 1.2936161121400299e-05
+  },
+  "inboard_static": {
+    "mass_kg": 90.0,
+    "centroid_m": [
+      6.580555555555679,
+      7.19332001371716e-17,
+      5.421010862427522e-20
+    ],
+    "modal_gram_error": 5.744729691947725e-08,
+    "first_wing_kinetic_fraction": 1.0000000000000016
+  },
+  "inboard_low": {
+    "mass_kg": 2085.336021,
+    "centroid_m": [
+      0.008095101139577359,
+      -0.013753587379287899,
+      0.07859998148950591
+    ],
+    "modal_gram_error": 2.825361542502236e-07,
+    "first_wing_kinetic_fraction": 0.9497984647870398,
+    "relative_linear_momentum": 6.066233659193054e-07,
+    "relative_angular_momentum": 2.6890533504669953e-06
+  },
+  "inboard_high": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139573731,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 1.648192269332327e-07,
+    "first_wing_kinetic_fraction": 0.9511789582875411,
+    "relative_linear_momentum": 2.1609946077526495e-06,
+    "relative_angular_momentum": 2.5431058854933373e-06
+  },
+  "inboard_soft": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139577657,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 9.985787663424617e-08,
+    "first_wing_kinetic_fraction": 0.9571136789315121,
+    "relative_linear_momentum": 2.4976024501689076e-07,
+    "relative_angular_momentum": 6.42944103565646e-06
+  },
+  "inboard_locked": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139577657,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 6.593249102238019e-08,
+    "first_wing_kinetic_fraction": 0.9495918502848345,
+    "relative_linear_momentum": 3.9947229776302383e-07,
+    "relative_angular_momentum": 4.7931544349735515e-06
+  },
+  "inboard_full_edge": {
+    "mass_kg": 2085.3360210000005,
+    "centroid_m": [
+      0.008095101139577657,
+      -0.013753587379287897,
+      0.07859998148950588
+    ],
+    "modal_gram_error": 8.456016042934777e-08,
+    "first_wing_kinetic_fraction": 0.9534405501426234,
+    "relative_linear_momentum": 1.2517414887730622e-08,
+    "relative_angular_momentum": 1.2751001577199614e-06
+  },
+  "inboard_handoff": {
+    "mass_kg": 1558.7280965509974,
+    "centroid_m": [
+      0.010829987627317426,
+      -0.16029490967760102,
+      0.22340018568835626
+    ],
+    "modal_gram_error": 1.0171586661833487e-07,
+    "first_wing_kinetic_fraction": 0.9341539202298861,
+    "relative_linear_momentum": 2.4323106190217625e-07,
+    "relative_angular_momentum": 4.146355310556423e-06
+  },
+  "inboard_clamped": {
+    "mass_kg": 90.0,
+    "centroid_m": [
+      6.580555555555563,
+      1.5419764230904953e-17,
+      2.409338161078899e-21
+    ],
+    "modal_gram_error": 8.097610115775922e-08,
+    "first_wing_kinetic_fraction": 1.0
+  }
+}

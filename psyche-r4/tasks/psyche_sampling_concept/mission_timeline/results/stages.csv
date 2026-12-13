@@ -1,0 +1,13 @@
+﻿phase,config,status,vehicle,epoch_tdb,mass_kg,xe_kg,chemical_kg,return_prop_kg,usable_wh,sample_kg,residue_kg
+outbound,远距交接,candidate,stack,2034-07-31T22:55:40.028,1558.7280965509974,18.728096550997293,20,90.00000000000001,3500.0,0.0,0.0
+capture,勘察,missing,,,,,,,,,
+descent,整器着陆,blocked,,,,,,,,,
+anchor,四足锚定,blocked,,,,,,,,,
+sampling,装样完成,blocked,,,,,,,,,
+wait,待离面,blocked,,,,,,,,,
+ascent,独立返回器,blocked,,,,,,,,,
+return_cruise,返航巡航,blocked,,,,,,,,,
+earth_approach,舱器分离前,blocked,,,,,,,,,
+entry,再入界面,blocked,,,,,,,,,
+recovery,地面回收,blocked,,,,,,,,,
+flyby,运输器飞越,blocked,,,,,,,,,

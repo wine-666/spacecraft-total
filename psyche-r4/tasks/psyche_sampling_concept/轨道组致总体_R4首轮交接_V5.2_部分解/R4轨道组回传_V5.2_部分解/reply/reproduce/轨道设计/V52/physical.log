@@ -1,0 +1,417 @@
+RESULT 0 3233874.6482754517 141.5150733655507 525.7139127424377
+SHIFT 1.1301838610406754
+
+Interpreting scripts from the file.
+***** file: ./r4EarthOut.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+
+Mission run completed.
+===> Total Run Time: 0.905 seconds
+
+========================================
+
+Interpreting scripts from the file.
+***** file: ./real.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 703684.739748001447879};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.177192e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 719999.999999993480742};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.475215e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 719999.999999993480742};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.475215e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 720000.000000013038516};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.445413e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 864000.000000000000000};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.251698e-06
+
+Mission run completed.
+===> Total Run Time: 2.910 seconds
+
+========================================
+
+Interpreting scripts from the file.
+***** file: ./real.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel RESULT 1 191476.79043029557 9.137099066568101 526.4481084157542
+SHIFT 0.2170048235084792
+D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 617284.739748001447879};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.177192e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 719999.999999993480742};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.475215e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 719999.999999993480742};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.039356e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 720000.000000013038516};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.452863e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 720000.000000013038516};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.452863e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 720000.000000013038516};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.452863e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 864000.000000000000000};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.251698e-06
+
+Mission run completed.
+===> Total Run Time: 2.913 seconds
+
+========================================
+
+Interpreting scripts from the file.
+***** file: ./real.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 719999.999999993480742};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.475215e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 720000.000000013038516};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 720000.000000013038516};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 864000.000000000000000};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the dRESULT 2 102.5609664804229 0.006195211361615748 526.6074324183585
+SHIFT 0.0006701651556216898
+RESULT 3 0.015381537432913645 9.649342451931907e-07 526.6079244507391
+ifference from the desired value is 1.266599e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 864000.000000000000000};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.266599e-06
+
+Mission run completed.
+===> Total Run Time: 2.915 seconds
+
+========================================
+
+Interpreting scripts from the file.
+***** file: ./real.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 598477.620727418223396};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.197681e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 719999.999999993480742};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.475215e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 489277.588288861443289};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.028180e-06
+
+Mission run completed.
+===> Total Run Time: 2.891 seconds
+
+========================================
+
+Interpreting scripts from the file.
+***** file: ./daily.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.022592e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.043081e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.043081e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.337379e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.352280e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.352280e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.352280e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.337379e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.363456e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.326203e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.370907e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 81546.264714797143824};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.028180e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 81546.264714797143824};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.028180e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.028180e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.028180e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the lCHECK daily 0.08019908676708692 4.2574507376002124e-06
+ine "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+
+Mission run completed.
+===> Total Run Time: 12.517 seconds
+
+========================================
+
+Interpreting scripts from the file.
+***** file: ./half.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 71999.999999993451638};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.45CHECK half 0.01929004189803853 8.488173002436146e-07
+4545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+
+Mission run completed.
+===> Total Run Time: 13.575 seconds
+
+========================================
+
+Interpreting scripts from the file.
+***** file: ./perturb.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021544e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.021661e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.022592e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.020730e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.018867e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.043081e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545442044036};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.041219e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.022592e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.018867e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 85496.802961048524594};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.080334e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 85496.802961068169679};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.059845e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 67921.184936941426713};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.296401e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 67921.184936921781627};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.316890e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.357868e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.352280e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.337379e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.352280e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.337379e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.352280e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.363456e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.363456e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.363456e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999994906830};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.356006e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.370907e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.370907e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.370907e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.378357e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.370907e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.333654e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.378357e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.370907e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.326203e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.341105e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 79999.999999975261744};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.385808e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 80000.000000014551915};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.326203e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 81546.264714797143824};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.028180e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.028180e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "PrCHECK perturb 5323.281523085206 0.2276598778990838
+opagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545461689122};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.013279e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 78545.454545422398951};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.057982e-06
+**** WARNING **** For the line "Propagate Arc(Probe) {Probe.ElapsedSecs = 57680.602927620930132};" the achieved stop is outside of the stopping tolerance (1.000000e-06) for time based stops; the difference from the desired value is 1.370907e-06
+
+Mission run completed.
+===> Total Run Time: 12.701 seconds
+
+========================================

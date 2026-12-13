@@ -1,0 +1,104 @@
+{
+  "status": "disconnected_screens_only",
+  "descent": {
+    "assumed_start_mass_kg": 1558.7280965509972,
+    "duration_s": 10920.295764387549,
+    "used_kg": 94.65941680260585,
+    "missing_kg": 74.65941680260585,
+    "peak_n": 564.6055170611183,
+    "exhaustion": {
+      "time_s": 10499.16774410625,
+      "altitude_m": 19.202989377794438,
+      "radial_m_s": 0.04515517282567183,
+      "inertial_tangent_m_s": 125.70150973752676,
+      "surface_relative_tangent_m_s": 79.53097900078448
+    },
+    "shadow_end_wh": 785.8914035878897,
+    "min_constant_gen_for_2500wh_w": 536.8216691389396
+  },
+  "chemical_limits": [
+    {
+      "handoff_xe_kg": 15,
+      "cap_tank_kg": 69.58371761954959,
+      "cap_abort_kg": 70.41688579900551,
+      "cap_duty_kg": 312.19915060962217,
+      "combined_chemical_cap_kg": 69.58371761954959,
+      "increase_vs_R20_kg": 49.58371761954959,
+      "separation_at_cap_kg": 2146.6837176195495
+    },
+    {
+      "handoff_xe_kg": 18.72809655099718,
+      "cap_tank_kg": 54.820677287988474,
+      "cap_abort_kg": 66.68878924800833,
+      "cap_duty_kg": 308.471054058625,
+      "combined_chemical_cap_kg": 54.820677287988474,
+      "increase_vs_R20_kg": 34.820677287988474,
+      "separation_at_cap_kg": 2131.9206772879884
+    },
+    {
+      "handoff_xe_kg": 20.0,
+      "cap_tank_kg": 49.784015372551266,
+      "cap_abort_kg": 65.41688579900551,
+      "cap_duty_kg": 307.19915060962217,
+      "combined_chemical_cap_kg": 49.784015372551266,
+      "increase_vs_R20_kg": 29.784015372551266,
+      "separation_at_cap_kg": 2126.8840153725514
+    },
+    {
+      "handoff_xe_kg": 25.0,
+      "cap_tank_kg": 29.984313125552944,
+      "cap_abort_kg": 60.41688579900551,
+      "cap_duty_kg": 302.19915060962217,
+      "combined_chemical_cap_kg": 29.984313125552944,
+      "increase_vs_R20_kg": 9.984313125552944,
+      "separation_at_cap_kg": 2107.084313125553
+    }
+  ],
+  "surface": [
+    {
+      "site": "eq0",
+      "assumed_touchdown_wh": 2500.0,
+      "first_window_tdb": "2034-09-29T22:55:40.028000",
+      "active_wh": 6814.650000000044,
+      "cycles": 6,
+      "work_and_tx_h": 58.744,
+      "min_wh": 1383.3615047595438,
+      "end_wh": 2515.733333333355,
+      "power_floor_margin_wh": 583.3615047595438,
+      "required_touchdown_same_plan_wh": 1916.638495240459,
+      "contact_confirmed": null,
+      "standby_worst_wh_per_rotation": -1678.3999999999996,
+      "standby_below_floor_tdb": "2035-04-22T08:03:06.428"
+    },
+    {
+      "site": "S25",
+      "assumed_touchdown_wh": 2500.0,
+      "first_window_tdb": "2034-09-29T22:55:40.028000",
+      "active_wh": 6814.650000000037,
+      "cycles": 6,
+      "work_and_tx_h": 46.156,
+      "min_wh": 990.4178325348724,
+      "end_wh": 2597.6000000000204,
+      "power_floor_margin_wh": 190.41783253487245,
+      "required_touchdown_same_plan_wh": 2096.8564630284923,
+      "contact_confirmed": null,
+      "standby_worst_wh_per_rotation": 994.1047171308711,
+      "standby_below_floor_tdb": null
+    }
+  ],
+  "independent_return": {
+    "start_tdb": "2036-06-17T10:46:01.451",
+    "start_kg": 249.32484132252532,
+    "used_kg": 55.118884108057586,
+    "pre_release_kg": 194.20595721446773,
+    "post_release_kg": 139.20595721446773,
+    "diversion_kg": 1.3244457766255096,
+    "left_kg": 12.88151143784222,
+    "above_reserve_kg": 8.733041794062984,
+    "entry_tdb": "2038-08-28T10:46:01.451",
+    "entry_speed_km_s": 13.215736358090359,
+    "gamma_deg": -8.00000064086836,
+    "min_normal_area_m2": 20.292718965057748,
+    "peak_bus_w": 650.0
+  }
+}

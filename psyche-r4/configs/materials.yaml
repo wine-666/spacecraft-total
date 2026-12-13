@@ -1,0 +1,79 @@
+materials:
+  aluminum_7075_t6:
+    elastic_modulus_gpa: 71.7
+    density_kg_m3: 2810
+    allowable_stress_mpa: 435
+    evidence_class: aerospace_handbook_value_pending_supplier_batch
+    confidence: 0.75
+  cfrp_aluminum_honeycomb:
+    elastic_modulus_gpa: 25.0
+    density_kg_m3: 550
+    allowable_stress_mpa: 80
+    evidence_class: equivalent_sandwich_panel_pending_layup
+    confidence: 0.45
+  aluminum_cfrp_honeycomb_primary_structure:
+    elastic_modulus_gpa: 30.0
+    density_kg_m3: 900
+    allowable_stress_mpa: 110
+    yield_strength_mpa: 110
+    ultimate_strength_mpa: 145
+    compressive_allowable_mpa: 90
+    shear_allowable_mpa: 45
+    poisson_ratio: 0.30
+    architecture: aluminum_cfrp_facesheets_with_aluminum_honeycomb_core_equivalent
+    evidence_class: equivalent_bus_panel_pending_facesheet_core_and_joint_definition
+    confidence: 0.30
+  cfrp_optical_bench_aluminum_electronics:
+    elastic_modulus_gpa: 38.0
+    density_kg_m3: 1750
+    allowable_stress_mpa: 120
+    evidence_class: optical_payload_equipment_homogenization_pending_layup_and_mount_test
+    confidence: 0.30
+  titanium_6al4v_and_steel:
+    elastic_modulus_gpa: 110.0
+    density_kg_m3: 4650
+    allowable_stress_mpa: 500
+    evidence_class: mixed_mechanism_equivalent_pending_detailed_geometry
+    confidence: 0.50
+  aluminum_housing_fr4_electronics:
+    elastic_modulus_gpa: 15.0
+    density_kg_m3: 1500
+    allowable_stress_mpa: 70
+    evidence_class: equipment_envelope_homogenization
+    confidence: 0.35
+  lithium_ion_pack_fr4_aluminum:
+    elastic_modulus_gpa: 4.0
+    density_kg_m3: 1800
+    allowable_stress_mpa: 20
+    evidence_class: battery_pack_homogenization
+    confidence: 0.30
+  fr4_aluminum_electronics:
+    elastic_modulus_gpa: 12.0
+    density_kg_m3: 1600
+    allowable_stress_mpa: 60
+    evidence_class: avionics_stack_homogenization
+    confidence: 0.35
+  aluminum_steel_electronics:
+    elastic_modulus_gpa: 30.0
+    density_kg_m3: 2500
+    allowable_stress_mpa: 100
+    evidence_class: reaction_wheel_cluster_homogenization
+    confidence: 0.40
+  titanium_6al4v_tank_and_aluminum_valves:
+    elastic_modulus_gpa: 105.0
+    density_kg_m3: 3100
+    allowable_stress_mpa: 400
+    evidence_class: propulsion_assembly_homogenization
+    confidence: 0.45
+  nickel_superalloy_hot_thruster_screening:
+    elastic_modulus_gpa: 190.0
+    density_kg_m3: 8400
+    allowable_stress_mpa: 100
+    evidence_class: conservative_hot_thruster_material_screening_not_release
+    confidence: 0.30
+  rf_laminate_copper_aluminum:
+    elastic_modulus_gpa: 18.0
+    density_kg_m3: 2100
+    allowable_stress_mpa: 65
+    evidence_class: rf_panel_homogenization
+    confidence: 0.35

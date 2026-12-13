@@ -1,0 +1,147 @@
+simulation:
+  policy: layered_optional_backends
+  required_domains: [orbit_numerical, structure_screening]
+  external_backends_optional: true
+
+backends:
+  multiphysics:
+    optional: [ansys_workbench, ansys_mapdl, ansys_fluent_icepak]
+    ansys_2024_r2:
+      enabled: false
+      declared_version: 2024 R2
+      required_when_enabled: true
+      installation_root: D:/ansys1/ANSYS Inc/v242
+      workbench_executable: D:/ansys1/ANSYS Inc/v242/Framework/bin/Win64/RunWB2.exe
+      mapdl_executable: D:/ansys1/ANSYS Inc/v242/ansys/bin/winx64/ANSYS242.exe
+      fluent_executable: D:/ansys1/ANSYS Inc/v242/fluent/ntbin/win64/fluent.exe
+      spaceclaim_executable: D:/ansys1/ANSYS Inc/v242/scdm/SpaceClaim.exe
+      reference_project: F:/ansys/1.wbpj
+      run_root: F:/program/ANSYS/runs/cubesat_mvp
+      log_root: F:/program/ANSYS/logs/cubesat_mvp
+      temp_root: F:/program/ANSYS/temp
+      intended_use: high_fidelity_thermal_and_structural_cross_validation
+  orbit:
+    baseline: scipy_two_body
+    optional: [orekit, gmat]
+    gmat:
+      enabled: true
+      declared_version: R2026a
+      required_when_enabled: true
+      executable: F:/program/env/GMAT/R2026a/bin/GmatConsole.exe
+      startup_file: F:/program/env/GMAT/user/gmat_startup_file.txt
+      run_root: F:/program/env/GMAT/runs/cubesat_mvp
+      log_root: F:/program/env/GMAT/logs/cubesat_mvp
+      temp_root: F:/program/env/GMAT/temp
+      user_root: F:/program/env/GMAT/user
+      timeout_seconds: 60
+      maximum_radius_difference_percent: 0.05
+  structure:
+    baseline: equivalent_beam
+    optional: [gmsh, calculix]
+    fem:
+      enabled: true
+      gmsh_declared_version: 4.15.2
+      calculix_declared_version: dynamic solver bundled with PrePoMax 2.5.0
+      prepomax_declared_version: 2.5.0
+      required_when_enabled: true
+      gmsh_executable: F:/program/Gmsh/app/gmsh-4.15.2-Windows64/gmsh.exe
+      calculix_executable: F:/program/PrePoMax/app/PrePoMax v2.5.0/Solver/ccx_dynamic.exe
+      prepomax_executable: F:/program/PrePoMax/app/PrePoMax v2.5.0/PrePoMax.exe
+      run_root: F:/program/PrePoMax/runs/cubesat_mvp
+      gmsh_log_root: F:/program/Gmsh/logs/cubesat_mvp
+      calculix_log_root: F:/program/PrePoMax/logs/cubesat_mvp
+      gmsh_temp_root: F:/program/Gmsh/temp
+      calculix_temp_root: F:/program/PrePoMax/temp
+      gmsh_user_root: F:/program/Gmsh/user
+      calculix_user_root: F:/program/PrePoMax/user
+      timeout_seconds: 120
+      assembly_mesh_min_mm: 8.0
+      assembly_mesh_max_mm: 20.0
+      equivalent_mesh_size_mm: 20.0
+      mesh_convergence_enabled: true
+      mesh_refinement_ratio: 0.70
+      maximum_mode_mesh_difference_percent: 5.0
+      maximum_displacement_mesh_difference_percent: 15.0
+      maximum_stress_mesh_difference_percent: 20.0
+      maximum_analytical_fem_mode_difference_percent: 30.0
+      connected_shell_model_enabled: true
+      connected_shell_mesh_size_mm: 100.0
+      connected_shell_thickness_mm: 2.0
+      connected_deck_thickness_mm: 2.0
+      connected_shell_panel_structure_mass_fraction: 0.7
+      internal_deck_z_fractions: [0.2, 0.4, 0.6, 0.8]
+      connected_joint_model_enabled: true
+      connected_deck_edge_inset_mm: 25.0
+      connected_joint_beam_width_mm: 20.0
+      connected_joint_beam_thickness_mm: 8.0
+      connected_joint_elastic_modulus_gpa: 71.7
+      connected_joint_softening_factor: 0.5
+      maximum_joint_softening_mode_drop_percent: 30.0
+      maximum_shell_analytical_mode_difference_percent: 25.0
+      minimum_assembly_volume_count: 1
+      minimum_yield_safety_factor: 1.5
+      minimum_ultimate_safety_factor: 1.4
+      minimum_buckling_safety_factor: 1.4
+      minimum_first_mode_hz: 25.0
+
+orbit_numerical:
+  relative_tolerance: 1.0e-10
+  absolute_tolerance: 1.0e-12
+  maximum_specific_energy_drift: 1.0e-8
+  maximum_radius_drift_percent: 0.05
+  maximum_period_error_percent: 0.10
+
+structure_screening:
+  material: aluminum_6061_t6
+  elastic_modulus_gpa: 68.9
+  yield_strength_mpa: 276.0
+  wall_thickness_mm: 2.0
+  launch_axial_load_g: 12.0
+  launch_lateral_load_g: 8.0
+  minimum_yield_safety_factor: 1.5
+  minimum_ultimate_safety_factor: 1.4
+  minimum_buckling_safety_factor: 1.4
+  maximum_static_displacement_mm: 5.0
+  panel_buckling_coefficient: 4.0
+  panel_buckling_knockdown: 0.50
+  effective_length_factor: 2.0
+  minimum_first_mode_hz: 25.0
+
+structure_joint_screening:
+  enabled: true
+  deck_count: 4
+  fasteners_per_deck: 16
+  bolt_nominal_diameter_mm: 5.0
+  bolt_tensile_stress_area_mm2: 14.2
+  hole_diameter_mm: 5.5
+  washer_outer_diameter_mm: 12.0
+  bracket_thickness_mm: 4.0
+  fastener_edge_distance_mm: 10.0
+  potted_insert_diameter_mm: 30.0
+  core_depth_mm: 20.0
+  supported_mass_cg_offset_fraction: 0.15
+  deck_self_mass_fraction_of_structure: 0.05
+  load_distribution_factor: 1.25
+  preload_per_fastener_n: 8000.0
+  preload_retention_factor: 0.75
+  interface_friction_coefficient: 0.20
+  bolt_yield_allowable_mpa: 600.0
+  bolt_ultimate_allowable_mpa: 800.0
+  bracket_bearing_allowable_mpa: 200.0
+  bracket_shear_allowable_mpa: 120.0
+  facesheet_pull_through_allowable_mpa: 80.0
+  potted_insert_core_shear_allowable_mpa: 2.0
+  potted_insert_core_tension_allowable_mpa: 0.8
+  fastener_material_density_kg_m3: 4430.0
+  washer_material_density_kg_m3: 2810.0
+  potting_material_density_kg_m3: 1600.0
+  washer_thickness_mm: 1.5
+  additional_fastener_grip_length_mm: 5.0
+  minimum_yield_safety_factor: 1.5
+  minimum_ultimate_safety_factor: 1.4
+  minimum_bearing_safety_factor: 1.5
+  minimum_pull_through_safety_factor: 1.5
+  minimum_core_safety_factor: 1.4
+  minimum_slip_safety_factor: 1.5
+  minimum_separation_safety_factor: 1.5
+  evidence_class: conservative_pdr_joint_assumptions_pending_supplier_and_joint_test

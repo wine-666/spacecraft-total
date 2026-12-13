@@ -1,0 +1,360 @@
+revision: R4
+issued: '2026-12-13'
+direction: 总体提供试算条件，轨道组分算例复制 orbit_response.yaml 回传。此文件不能直接覆盖 CubeSet 输入。
+status: 整器 v4，返回器离面湿质量控制为 270 kg，运输器干质量暂配 125 kg。低推力轨迹、返回器硬件与能源待验证。
+priorities:
+- R20 首算，离面 270 kg。先查 850 天，再比较 1000 / 1200 天；任何质量改变须联算去程。
+starting_cases:
+  R:
+    case: R20
+    dry_kg: 1430
+    return_prop_kg: 90
+    near_prop_kg: 20
+    xenon_burn_kg: 530.336021
+    xenon_reserve_kg: 15
+    xenon_loaded_kg: 545.336021
+    separation_kg: 2085.336021
+    after_cruise_kg: 1555.0
+    burn_days: 722.336075
+    duty_850d_pct: 84.980715
+    min_days_at_85pct: 849.807147
+    time_850d_ok: true
+    xenon_557p1_ok: true
+    ideal_near_dv_m_s: 27.928714
+    ideal_near_dv_holding_5kg_m_s: 20.912568
+    abort_force_at_0p111_n: 561.355
+mass_accounting:
+  upper_stage_included: false
+  sample_at_launch_kg: 0
+  growth_inside_dry_kg: 105
+  sampling_hardware_in_dry_kg: 78
+  R_return_dry_included_kg: 175
+  R_mount_included_kg: 20
+  delivery: 地面净样 5 kg。装样至回收暂按无额外损失估算。
+  after_cruise: 含近表面工质全额及巡航余量。按交会后的实际消耗再扣重。
+  R_loaded_mass_before_post_rendezvous_burn_kg: 1579.3
+  R_platform_after_release_before_post_rendezvous_burn_kg: 1309.3
+  sample_transfer_in_dry_kg: 7
+  dry_breakdown_kg:
+    structure_and_interfaces: 285
+    power_and_storage: 220
+    avionics_and_adcs: 100
+    telecommunications: 85
+    cruise_propulsion_and_tank: 100
+    near_surface_propulsion_and_tank: 65
+    thermal_and_harness: 85
+    support_and_fixation: 105
+    sample_transfer: 7
+    mass_growth_allowance: 105
+    sampling_package: 78
+    return_vehicle_dry: 175
+    return_mount: 20
+  mass_and_cg: mass_stages.csv
+  R_carried_outbound_excluding_mount_kg: 265.0
+launch:
+  search_years_utc_inclusive:
+  - 2028
+  - 2032
+  parking_circular_km: 400
+  injection_by: upper_stage
+  reference_c3_km2_s2: 43.16
+  reference_injection_dv_m_s: 5011
+  launcher_mass_limit_kg: null
+  routes:
+  - direct
+  - Mars_gravity_assist
+  mars_min_altitude_km: null
+  selection: 逐窗查出发方向、运力与飞越安全，先筛约束再列耗剂和航时。
+cruise:
+  start: upper_stage_separation
+  end: target_relative_velocity_match_before_survey
+  target_days: 850
+  alternative_days:
+  - 1000
+  - 1200
+  hard_limit_days: null
+  thrust_n: 0.15
+  isp_s: 1800
+  simultaneous_units: 1
+  throttle_fraction:
+  - 0
+  - 1
+  engine_bus_w: 2500
+  platform_w: 400
+  max_duty_fraction: 0.85
+  duty_definition: 全程含停机，另报逐段与滚动 30 天最大值。
+  high_rate_downlink_when_thrusting: false
+  initial_equivalent_dv_m_s: 5180.0492869500185
+  correction_included_m_s: 200
+  mdot_kg_s: 8.497635108149403e-06
+  loaded_xenon_screen_kg: 557.1
+  unusable_xenon_kg: null
+  reserve_kg: 15
+  max_burn_at_target_kg: 530.456374
+  external_cruise_consumption_kg: null
+  external_rule: 只填分离至交会机载实耗，含实际修正，不再加 200 m/s。15 kg 单列。交会后电推用量单列并加入发射装填，重算质量与开机时间。
+  time_margin_at_target_h: 3.9341920996184854
+  burn_margin_at_target_kg: 0.12035278406847283
+power:
+  solar_area_m2: 100
+  solar_flux_1au_w_m2: 1361
+  efficiency: 0.3
+  derating: 0.82
+  normal_1au_w: 33480.6
+  reference_distance_au: 3.3
+  full_thrust_min_generation_w: 3045.0
+  ideal_full_thrust_radius_au: 3.315912
+  base_rule: P = 33480.6 × 有效受光系数 / 日距AU²。基准巡航正照系数为 1。供电低于 3045 W 时停推，不以电池补推。
+  stress_rule: 独立敏感性工况再乘 0.98^(天数/365.25) × cos(10°)，如已输入真实偏角则不重复扣除。
+  stress_generation_day850_at_3p3au_w: 2888.67
+  thermal_capacity_ref_w: 1738.2404015267011
+  min_heat_margin_fraction: 0.1
+  cruise_heat_ref_w: 1576.1022500000001
+  mode_platform_loads_w:
+    cruise_thrust:
+      avionics: 95
+      attitude_control: 115
+      communications: 55
+      thermal: 85
+      power_conversion: 50
+    approach:
+      avionics: 135
+      attitude_control: 210
+      communications: 70
+      thermal: 110
+      power_conversion: 75
+      near_surface_propulsion_electrical: 250
+    attached_sampling:
+      avionics: 105
+      attitude_control: 55
+      communications: 35
+      thermal: 95
+      power_conversion: 60
+    downlink_recharge:
+      avionics: 95
+      attitude_control: 65
+      communications: 290
+      thermal: 95
+      power_conversion: 55
+    safe_shadow:
+      avionics: 70
+      attitude_control: 45
+      communications: 20
+      thermal: 210
+      power_conversion: 35
+  mode_sun_factor:
+    cruise_thrust: 1.0
+    approach: 0.5
+    attached_sampling: 0.15
+    downlink_recharge: 0.4
+    safe_shadow: 0
+  equipment_ratings_w:
+    battery_charge_bus_limit_w: null
+    battery_discharge_bus_limit_w: null
+    bus_output_limit_w: null
+  verification_status: conditional
+  mode_peak_w:
+    cruise_thrust: 2900
+    approach: 850
+    attached_sampling: 1070
+    downlink_recharge: 600
+    safe_shadow: 380
+approach:
+  propellant_kg_cases:
+  - 20
+  - 40
+  - 60
+  - 70
+  - 80
+  - 100
+  propellant_limit_kg: null
+  isp_s: 220
+  abort_hold_sensitivity_kg: 5
+  abort:
+    height_at_command_m: 2
+    descent_speed_at_command_m_s: 0.25
+    response_delay_s: 0.5
+    outward_net_acceleration_m_s2: 0.25
+    retreat_speed_m_s: 0.5
+    specific_impulse_s: 220
+    available_thruster_count: 2
+    unit_thrust_allocation_n: 300
+    thrust_axis_offset_deg: 15
+  ideal_normal_thrust_n: 579.555
+  survey_altitude_reference_km: 300
+  gravity_test_m_s2:
+  - 0.06
+  - 0.09
+  - 0.111
+  fixed_clearance_mm: 790
+  span_m: 23.55
+  wing_gap_flat_m: 2.08
+  required: 交会至触地分段列电推与化推切换状态、捕获、勘察、悬停及下降用量。中止另走分支，算至安全状态。报单机失效、推力调节、地形及喷流约束。
+surface_R:
+  site_example_only: 2037-05-11 赤道候选点，仅供敏感性比较。坐标、星固零点和实际日期由轨道组提供。
+  rotation_h: 4.196
+  cycles: 6
+  sampling_s: 5400
+  transfer_s: 900
+  device_sampling_wh: 498.941667
+  device_peak_w: 720
+  peak_s_each: 2
+  peaks_per_cycle: 9
+  bus_sampling_peak_w: 1070
+  profile: integrated_cycle.csv
+  transfer_bus_screen_w:
+  - 450
+  - 430
+  receiver_excluded_in_csv: false
+  ore_per_cycle_kg: 4.05
+  retention: 0.9
+  net_delivery_kg:
+  - 0.9
+  - 0.9
+  - 0.9
+  - 0.9
+  - 0.9
+  - 0.5
+  residue_kg: 19.3
+  sampling_sun_factor: 0.15
+  recharge_only_factors:
+  - 0.4
+  - 0.47
+  - 0.58
+  downlink_sun_factor: 0.4
+  minimum_solar_elevation_deg: 15
+  minimum_earth_elevation_deg: 20
+  first_horizon_rotations: 40
+  battery_nameplate_wh: 5000
+  usable_wh: 3500
+  minimum_usable_wh: 800
+  charge_eff: 0.9
+  discharge_eff: 0.95
+  touchdown_usable_wh: null
+  idle_lit_w: 350
+  idle_dark_w: 380
+  downlink_bus_w: 600
+  downlink_kbps:
+  - 14
+  - 10
+  batch_mbit: 180
+  buffer_mbit: 360
+  reference_time_h: 92.312
+  rule: 整器四足锚定并确认后开工。触地至开工独立积分锚定及等待能耗。每轮 6300 s 连续，六轮后下传，包含末圈阴影。
+  supplier_profile: sampling/power.csv
+  receiver_w: 15
+  transfer_rule: 整器装舱 450 W、关阀 430 W，均已计入接收端。供方原表的整器列未含接收端。
+  reference_minimum_wh: 813.2419353341955
+  minimum_start_for_unchanged_schedule_wh: 3486.7580646658043
+  comparison_time_h: 100.704
+  comparison_minimum_wh: 1085.0034623749477
+  comparison_rule: 调度储备增加 200 Wh 的对照，未替换原排程。两案按锚定且首窗满电，太阳与地球时角差 17.5 度。
+  schedule_file: surface_plans.csv
+  reference_trace: reference_power_trace.csv
+  reference_offset_deg: 17.5
+  anchor_deployment_wh: null
+  anchor_hold_w: null
+  reference_operating_wh: 6814.65
+  reference_full_schedule_wh: 37948.12547619042
+  reference_start_wh: 3500
+  reference_recharge_factor: 0.4
+  reference_downlink_kbps: 14
+  comparison_recharge_factor: 0.4
+  comparison_reserve_wh: 1000
+  reference_actions_note: 参考起点为四足锚定完成后的首轮受光。计划圈表仅标明该圈主任务。
+independent_return_R:
+  mass_departure_kg: 270
+  carrier_dry_kg: 125
+  entry_capsule_with_sample_kg: 55
+  sample_included_kg: 5
+  delta_v_m_s:
+    surface_departure: 250
+    return_cruise: 5180.0492869500185
+    carrier_flyby: 30
+  propellant_kg:
+    surface_departure: 20.675158677474684
+    return_cruise: 63.40750027352
+    carrier_flyby: 1.7688714052260939
+    held_reserve: 4.1484696437792365
+  isp_s:
+    surface_departure: 320
+    return_cruise: 1800
+    carrier_flyby: 320
+  correction_in_return_cruise_m_s: 200
+  entry_altitude_km: 120
+  entry_speed_reference_km_s: 12.88
+  earth_capture_kg: 0
+  thrust_n: null
+  bus_power_w: null
+  solar_area_m2: null
+  entry_corridor: null
+  rule: 偏转工质按分离前质量保守留量。实际先分离 55 kg 再入舱，再核算运输器偏转。反推独立设备能力和储存等待时长。总质量变动联动去程。
+  control_mass_kg: 270
+  propellant_total_including_reserve_kg: 90
+  minimum_departure_without_reserve_kg: 263.9174797054403
+  reserve_accounting: held_reserve 属于 90 kg 内未分罐随行工质，保留至偏转后。只将三段机动计作消耗。
+  dry_basis: 125 kg 是运输器分配，含独立电源、推进、通信和控制。硬件与包络待验证。
+  mass_history: return_stages.csv
+  sensitivity: return_sensitivity.csv
+delivery:
+  template: orbit_response.yaml
+  scale: TDB，发射与再入另附 UTC
+  frames: 日心黄道 J2000，近星附星固变换，地心惯性系注明轴向与原点
+  max_output_step_s:
+    cruise: 86400
+    flyby_and_proximity: 60
+    terminal_descent_and_abort: 0.1
+  events: 开关机、飞越、切换、分离和界面前后加点。另交站点太阳与地球方向、遮挡和可用窗口。
+  csv_columns: case,epoch_tdb,origin,frame,x_km,y_km,z_km,vx_km_s,vy_km_s,vz_km_s,r_sun_au,r_earth_au,tx_n,ty_n,tz_n,p_engine_w,p_bus_total_w,p_gen_w,mass_kg,tank_id,cum_used_kg,event
+  acceptance: 各段质量守恒、推力积分、步长收敛、独立复核和主要扰动。交会误差、飞越高度和着陆散布限值待评审。
+  trajectory_template: trajectory.csv
+  site_template: site_windows.csv
+  resource_template: phase_budget.csv
+  response_schema: v1
+  case_revision: R4
+  guidance: README.md
+geometry:
+  origin: 本体中心，X 展翼，Y 纵向，Z 离面。坐标单位 mm。
+  bus_mm:
+  - 3500
+  - 4200
+  - 2600
+  envelopes_mm:
+    launch_stowed:
+    - 3747.0
+    - 5000.0
+    - 4420.0
+    cruise_deployed:
+    - 23550.0
+    - 5000.0
+    - 4420.0
+    attached_work:
+    - 23550.0
+    - 5000.0
+    - 4920.0
+    anchored_after_release:
+    - 23550.0
+    - 5000.0
+    - 4460.0
+  return_center_mm:
+  - 0
+  - -1050
+  - 2025.0
+  return_size_mm:
+  - 1300
+  - 1400
+  - 1250
+  antenna_center_xy_mm:
+  - 0
+  - 1050
+  dish_diameter_mm: 2000
+  surface_z_mm: -2090
+  foot_center_xy_mm:
+  - - -1295
+    - -1554
+  - - -1295
+    - 1554
+  - - 1295
+    - -1554
+  - - 1295
+    - 1554

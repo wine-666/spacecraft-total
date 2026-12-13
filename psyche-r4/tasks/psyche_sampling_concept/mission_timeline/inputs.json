@@ -1,0 +1,24 @@
+{
+  "case_id": "R20_direct_2031_1000_01",
+  "separation_wh": 3500,
+  "unusable_xe_kg_for_screen": 0,
+  "screen_touchdown_wh": 2500,
+  "screen_extra_load_w": 0,
+  "platform_engine_limits": {
+    "continuous_h": null,
+    "cumulative_h": null
+  },
+  "phases": {
+    "capture": null,
+    "descent": null,
+    "anchor": null,
+    "sampling": null,
+    "wait": null,
+    "ascent": null,
+    "return_cruise": null,
+    "earth_approach": null,
+    "entry": null,
+    "recovery": null,
+    "flyby": null
+  }
+}

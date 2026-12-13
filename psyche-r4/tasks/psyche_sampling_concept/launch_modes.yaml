@@ -1,0 +1,21 @@
+# R4 launch screen. SI units. Null limits mean the carrier ICD is unavailable.
+launcher: null
+requirements_hz: {X: null, Y: null, Z: null}
+axis: Z
+base_z_m: -1.25
+base_xy_half_m: [0.868, 1.25]
+# Individual equivalent stiffnesses in MN/m. Not vendor measurements.
+base_per_point_MN_m: [25, 25, 50]
+lock_per_point_MN_m: [5, 5, 5]
+web_x_m: 0.868
+web_depth_m: 3.4
+web_height_m: 2.55
+web_elastic_efficiency: 0.55
+closure_equivalent_kg: 40
+closure_efficiency: 0.5
+nu: 0.33
+shear_factor: 0.8
+first_participating_fraction: 0.05
+mesh_divisions: [1, 2, 4, 8]
+ccx_modes: 18
+

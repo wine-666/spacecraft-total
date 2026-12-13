@@ -1,0 +1,1241 @@
+    1C
+    1UStowed R4 equivalent beam, spring coordinates and inertia particle
+    1UUSER                                                              
+    1UDATE              13.december.2026                                
+    1UTIME              19:39:42                                        
+    1UHOST                                                              
+    1UPGM               CalculiX                                        
+    1UVERSION           Version 2.22                             
+    1UCOMPILETIME       Sun Aug  4 19:44:24     2024                    
+    1UDIR                                                               
+    1UDBN                                                               
+    1UMAT    1SPRING                                                    
+    1UMAT    2SPRING                                                    
+    1UMAT    3SPRING                                                    
+    1UMAT    4SPRING                                                    
+    1UMAT    5SPRING                                                    
+    1UMAT    6SPRING                                                    
+    1UMAT    7SPRING                                                    
+    1UMAT    8SPRING                                                    
+    1UMAT    9SPRING                                                    
+    1UMAT   10SPRING                                                    
+    1UMAT   11SPRING                                                    
+    1UMAT   12SPRING                                                    
+    1UMAT   13SPRING                                                    
+    1UMAT   14SPRING                                                    
+    1UMAT   15SPRING                                                    
+    1UMAT   16SPRING                                                    
+    1UMAT   17SPRING                                                    
+    1UMAT   18SPRING                                                    
+    1UMAT   19SPRING                                                    
+    1UMAT   20SPRING                                                    
+    1UMAT   21SPRING                                                    
+    1UMAT   22SPRING                                                    
+    1UMAT   23SPRING                                                    
+    1UMAT   24SPRING                                                    
+    1UMAT   25SPRING                                                    
+    1UMAT   26SPRING                                                    
+    1UMAT   27SPRING                                                    
+    1UMAT   28SPRING                                                    
+    1UMAT   29SPRING                                                    
+    1UMAT   30SPRING                                                    
+    1UMAT   31SPRING                                                    
+    1UMAT   32SPRING                                                    
+    1UMAT   33SPRING                                                    
+    1UMAT   34SPRING                                                    
+    1UMAT   35SPRING                                                    
+    1UMAT   36SPRING                                                    
+    1UMAT   37SPRING                                                    
+    1UMAT   38SPRING                                                    
+    1UMAT   39SPRING                                                    
+    1UMAT   40SPRING                                                    
+    1UMAT   41SPRING                                                    
+    1UMAT   42SPRING                                                    
+    1UMAT   43SPRING                                                    
+    1UMAT   44SPRING                                                    
+    1UMAT   45SPRING                                                    
+    1UMAT   46SPRING                                                    
+    1UMAT   47SPRING                                                    
+    1UMAT   48SPRING                                                    
+    1UMAT   49SPRING                                                    
+    1UMAT   50SPRING                                                    
+    1UMAT   51SPRING                                                    
+    1UMAT   52SPRING                                                    
+    1UMAT   53SPRING                                                    
+    1UMAT   54SPRING                                                    
+    1UMAT   55SPRING                                                    
+    1UMAT   56SPRING                                                    
+    1UMAT   57SPRING                                                    
+    1UMAT   58SPRING                                                    
+    1UMAT   59SPRING                                                    
+    1UMAT   60SPRING                                                    
+    1UMAT   61SPRING                                                    
+    1UMAT   62SPRING                                                    
+    1UMAT   63SPRING                                                    
+    1UMAT   64SPRING                                                    
+    1UMAT   65SPRING                                                    
+    1UMAT   66SPRING                                                    
+    1UMAT   67SPRING                                                    
+    1UMAT   68SPRING                                                    
+    1UMAT   69SPRING                                                    
+    1UMAT   70SPRING                                                    
+    1UMAT   71SPRING                                                    
+    1UMAT   72SPRING                                                    
+    1UMAT   73SPRING                                                    
+    1UMAT   74SPRING                                                    
+    1UMAT   75SPRING                                                    
+    1UMAT   76SPRING                                                    
+    1UMAT   77SPRING                                                    
+    1UMAT   78SPRING                                                    
+    1UMAT   79SPRING                                                    
+    1UMAT   80SPRING                                                    
+    1UMAT   81SPRING                                                    
+    1UMAT   82SPRING                                                    
+    1UMAT   83SPRING                                                    
+    1UMAT   84SPRING                                                    
+    1UMAT   85SPRING                                                    
+    1UMAT   86SPRING                                                    
+    1UMAT   87SPRING                                                    
+    1UMAT   88SPRING                                                    
+    1UMAT   89SPRING                                                    
+    1UMAT   90SPRING                                                    
+    1UMAT   91SPRING                                                    
+    1UMAT   92SPRING                                                    
+    1UMAT   93SPRING                                                    
+    1UMAT   94SPRING                                                    
+    1UMAT   95SPRING                                                    
+    1UMAT   96SPRING                                                    
+    1UMAT   97SPRING                                                    
+    1UMAT   98SPRING                                                    
+    1UMAT   99SPRING                                                    
+    1UMAT  100SPRING                                                    
+    1UMAT  101SPRING                                                    
+    1UMAT  102SPRING                                                    
+    1UMAT  103SPRING                                                    
+    1UMAT  104SPRING                                                    
+    1UMAT  105SPRING                                                    
+    1UMAT  106SPRING                                                    
+    1UMAT  107SPRING                                                    
+    1UMAT  108SPRING                                                    
+    1UMAT  109SPRING                                                    
+    1UMAT  110SPRING                                                    
+    1UMAT  111SPRING                                                    
+    1UMAT  112SPRING                                                    
+    1UMAT  113SPRING                                                    
+    1UMAT  114SPRING                                                    
+    1UMAT  115SPRING                                                    
+    1UMAT  116SPRING                                                    
+    1UMAT  117SPRING                                                    
+    1UMAT  118SPRING                                                    
+    1UMAT  119SPRING                                                    
+    1UMAT  120SPRING                                                    
+    1UMAT  121SPRING                                                    
+    1UMAT  122SPRING                                                    
+    1UMAT  123SPRING                                                    
+    1UMAT  124SPRING                                                    
+    1UMAT  125SPRING                                                    
+    1UMAT  126SPRING                                                    
+    1UMAT  127SPRING                                                    
+    1UMAT  128SPRING                                                    
+    1UMAT  129SPRING                                                    
+    1UMAT  130SPRING                                                    
+    1UMAT  131SPRING                                                    
+    1UMAT  132SPRING                                                    
+    1UMAT  133SPRING                                                    
+    1UMAT  134SPRING                                                    
+    1UMAT  135SPRING                                                    
+    1UMAT  136SPRING                                                    
+    1UMAT  137SPRING                                                    
+    1UMAT  138SPRING                                                    
+    1UMAT  139SPRING                                                    
+    1UMAT  140SPRING                                                    
+    1UMAT  141SPRING                                                    
+    1UMAT  142SPRING                                                    
+    1UMAT  143SPRING                                                    
+    1UMAT  144SPRING                                                    
+    1UMAT  145SPRING                                                    
+    1UMAT  146SPRING                                                    
+    1UMAT  147SPRING                                                    
+    1UMAT  148SPRING                                                    
+    1UMAT  149SPRING                                                    
+    1UMAT  150SPRING                                                    
+    1UMAT  151SPRING                                                    
+    1UMAT  152SPRING                                                    
+    1UMAT  153SPRING                                                    
+    1UMAT  154SPRING                                                    
+    1UMAT  155SPRING                                                    
+    1UMAT  156SPRING                                                    
+    1UMAT  157SPRING                                                    
+    1UMAT  158SPRING                                                    
+    1UMAT  159SPRING                                                    
+    1UMAT  160SPRING                                                    
+    1UMAT  161SPRING                                                    
+    1UMAT  162SPRING                                                    
+    1UMAT  163SPRING                                                    
+    1UMAT  164SPRING                                                    
+    1UMAT  165SPRING                                                    
+    1UMAT  166SPRING                                                    
+    1UMAT  167SPRING                                                    
+    1UMAT  168SPRING                                                    
+    1UMAT  169SPRING                                                    
+    1UMAT  170SPRING                                                    
+    1UMAT  171SPRING                                                    
+    1UMAT  172SPRING                                                    
+    1UMAT  173SPRING                                                    
+    1UMAT  174SPRING                                                    
+    1UMAT  175SPRING                                                    
+    1UMAT  176SPRING                                                    
+    1UMAT  177SPRING                                                    
+    1UMAT  178SPRING                                                    
+    1UMAT  179SPRING                                                    
+    1UMAT  180SPRING                                                    
+    1UMAT  181SPRING                                                    
+    1UMAT  182SPRING                                                    
+    1UMAT  183SPRING                                                    
+    1UMAT  184SPRING                                                    
+    1UMAT  185SPRING                                                    
+    1UMAT  186SPRING                                                    
+    1UMAT  187SPRING                                                    
+    1UMAT  188SPRING                                                    
+    1UMAT  189SPRING                                                    
+    1UMAT  190SPRING                                                    
+    1UMAT  191SPRING                                                    
+    1UMAT  192SPRING                                                    
+    1UMAT  193SPRING                                                    
+    1UMAT  194SPRING                                                    
+    1UMAT  195SPRING                                                    
+    1UMAT  196SPRING                                                    
+    1UMAT  197SPRING                                                    
+    1UMAT  198SPRING                                                    
+    1UMAT  199SPRING                                                    
+    1UMAT  200SPRING                                                    
+    1UMAT  201SPRING                                                    
+    1UMAT  202SPRING                                                    
+    1UMAT  203SPRING                                                    
+    1UMAT  204SPRING                                                    
+    1UMAT  205MASS                                                      
+    1UMAT  206MASS                                                      
+    1UMAT  207MASS                                                      
+    1UMAT  208MASS                                                      
+    1UMAT  209MASS                                                      
+    1UMAT  210MASS                                                      
+    1UMAT  211MASS                                                      
+    1UMAT  212MASS                                                      
+    1UMAT  213MASS                                                      
+    1UMAT  214MASS                                                      
+    1UMAT  215MASS                                                      
+    1UMAT  216MASS                                                      
+    1UMAT  217MASS                                                      
+    1UMAT  218MASS                                                      
+    1UMAT  219MASS                                                      
+    1UMAT  220MASS                                                      
+    1UMAT  221MASS                                                      
+    1UMAT  222MASS                                                      
+    1UMAT  223MASS                                                      
+    1UMAT  224MASS                                                      
+    1UMAT  225MASS                                                      
+    1UMAT  226MASS                                                      
+    1UMAT  227MASS                                                      
+    1UMAT  228MASS                                                      
+    1UMAT  229MASS                                                      
+    1UMAT  230MASS                                                      
+    1UMAT  231MASS                                                      
+    1UMAT  232MASS                                                      
+    1UMAT  233MASS                                                      
+    1UMAT  234MASS                                                      
+    1UMAT  235MASS                                                      
+    1UMAT  236MASS                                                      
+    1UMAT  237MASS                                                      
+    1UMAT  238MASS                                                      
+    1UMAT  239MASS                                                      
+    1UMAT  240MASS                                                      
+    1UMAT  241MASS                                                      
+    1UMAT  242MASS                                                      
+    1UMAT  243MASS                                                      
+    1UMAT  244MASS                                                      
+    1UMAT  245MASS                                                      
+    1UMAT  246MASS                                                      
+    1UMAT  247MASS                                                      
+    1UMAT  248MASS                                                      
+    1UMAT  249MASS                                                      
+    1UMAT  250MASS                                                      
+    1UMAT  251MASS                                                      
+    1UMAT  252MASS                                                      
+    1UMAT  253MASS                                                      
+    1UMAT  254MASS                                                      
+    1UMAT  255MASS                                                      
+    1UMAT  256MASS                                                      
+    1UMAT  257MASS                                                      
+    1UMAT  258MASS                                                      
+    1UMAT  259MASS                                                      
+    1UMAT  260MASS                                                      
+    1UMAT  261MASS                                                      
+    1UMAT  262MASS                                                      
+    1UMAT  263MASS                                                      
+    1UMAT  264MASS                                                      
+    1UMAT  265MASS                                                      
+    1UMAT  266MASS                                                      
+    1UMAT  267MASS                                                      
+    1UMAT  268MASS                                                      
+    1UMAT  269MASS                                                      
+    1UMAT  270MASS                                                      
+    1UMAT  271MASS                                                      
+    1UMAT  272MASS                                                      
+    1UMAT  273MASS                                                      
+    1UMAT  274MASS                                                      
+    1UMAT  275MASS                                                      
+    1UMAT  276MASS                                                      
+    1UMAT  277MASS                                                      
+    1UMAT  278MASS                                                      
+    1UMAT  279MASS                                                      
+    1UMAT  280MASS                                                      
+    1UMAT  281MASS                                                      
+    1UMAT  282MASS                                                      
+    1UMAT  283MASS                                                      
+    1UMAT  284MASS                                                      
+    1UMAT  285MASS                                                      
+    1UMAT  286MASS                                                      
+    1UMAT  287MASS                                                      
+    1UMAT  288MASS                                                      
+    1UMAT  289MASS                                                      
+    1UMAT  290MASS                                                      
+    1UMAT  291MASS                                                      
+    1UMAT  292MASS                                                      
+    1UMAT  293MASS                                                      
+    1UMAT  294MASS                                                      
+    1UMAT  295MASS                                                      
+    1UMAT  296MASS                                                      
+    1UMAT  297MASS                                                      
+    1UMAT  298MASS                                                      
+    1UMAT  299MASS                                                      
+    1UMAT  300MASS                                                      
+    1UMAT  301MASS                                                      
+    1UMAT  302MASS                                                      
+    1UMAT  303MASS                                                      
+    1UMAT  304MASS                                                      
+    1UMAT  305MASS                                                      
+    1UMAT  306MASS                                                      
+    1UMAT  307MASS                                                      
+    1UMAT  308MASS                                                      
+    1UMAT  309MASS                                                      
+    1UMAT  310MASS                                                      
+    1UMAT  311MASS                                                      
+    1UMAT  312MASS                                                      
+    1UMAT  313MASS                                                      
+    1UMAT  314MASS                                                      
+    1UMAT  315MASS                                                      
+    1UMAT  316MASS                                                      
+    1UMAT  317MASS                                                      
+    1UMAT  318MASS                                                      
+    1UMAT  319MASS                                                      
+    1UMAT  320MASS                                                      
+    1UMAT  321MASS                                                      
+    1UMAT  322MASS                                                      
+    1UMAT  323MASS                                                      
+    1UMAT  324MASS                                                      
+    1UMAT  325MASS                                                      
+    1UMAT  326MASS                                                      
+    1UMAT  327MASS                                                      
+    1UMAT  328MASS                                                      
+    1UMAT  329MASS                                                      
+    1UMAT  330MASS                                                      
+    1UMAT  331MASS                                                      
+    1UMAT  332MASS                                                      
+    1UMAT  333MASS                                                      
+    1UMAT  334MASS                                                      
+    1UMAT  335MASS                                                      
+    1UMAT  336MASS                                                      
+    1UMAT  337MASS                                                      
+    1UMAT  338MASS                                                      
+    1UMAT  339MASS                                                      
+    1UMAT  340MASS                                                      
+    1UMAT  341MASS                                                      
+    1UMAT  342MASS                                                      
+    1UMAT  343MASS                                                      
+    1UMAT  344MASS                                                      
+    1UMAT  345MASS                                                      
+    1UMAT  346MASS                                                      
+    1UMAT  347MASS                                                      
+    1UMAT  348MASS                                                      
+    1UMAT  349MASS                                                      
+    1UMAT  350MASS                                                      
+    1UMAT  351MASS                                                      
+    1UMAT  352MASS                                                      
+    1UMAT  353MASS                                                      
+    1UMAT  354MASS                                                      
+    1UMAT  355MASS                                                      
+    1UMAT  356MASS                                                      
+    1UMAT  357MASS                                                      
+    1UMAT  358MASS                                                      
+    1UMAT  359MASS                                                      
+    1UMAT  360MASS                                                      
+    1UMAT  361MASS                                                      
+    1UMAT  362MASS                                                      
+    1UMAT  363MASS                                                      
+    1UMAT  364MASS                                                      
+    1UMAT  365MASS                                                      
+    1UMAT  366MASS                                                      
+    1UMAT  367MASS                                                      
+    1UMAT  368MASS                                                      
+    1UMAT  369MASS                                                      
+    1UMAT  370MASS                                                      
+    1UMAT  371MASS                                                      
+    1UMAT  372MASS                                                      
+    1UMAT  373MASS                                                      
+    1UMAT  374MASS                                                      
+    1UMAT  375MASS                                                      
+    1UMAT  376MASS                                                      
+    1UMAT  377MASS                                                      
+    1UMAT  378MASS                                                      
+    2C                           205                                     1
+ -1        59 0.00000E+00 0.00000E+00 0.00000E+00
+ -1        60 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        61 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        62 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        63 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        64 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        65 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        66 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        67 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        68 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        69 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        70 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        71 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        72 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        73 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        74 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        75 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        76 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        77 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        78 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        79 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        80 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        81 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        82 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        83 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        84 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        85 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        86 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        87 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        88 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        89 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        90 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        91 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        92 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        93 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        94 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        95 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        96 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        97 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        98 1.00000E+00 0.00000E+00 0.00000E+00
+ -1        99 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       100 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       101 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       102 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       103 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       104 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       105 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       106 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       107 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       108 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       109 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       110 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       111 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       112 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       113 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       114 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       115 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       116 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       117 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       118 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       119 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       120 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       121 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       122 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       123 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       124 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       125 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       126 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       127 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       128 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       129 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       130 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       131 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       132 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       133 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       134 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       135 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       136 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       137 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       138 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       139 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       140 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       141 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       142 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       143 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       144 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       145 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       146 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       147 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       148 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       149 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       150 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       151 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       152 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       153 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       154 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       155 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       156 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       157 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       158 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       159 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       160 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       161 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       162 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       163 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       164 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       165 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       166 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       167 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       168 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       169 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       170 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       171 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       172 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       173 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       174 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       175 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       176 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       177 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       178 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       179 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       180 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       181 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       182 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       183 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       184 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       185 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       186 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       187 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       188 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       189 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       190 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       191 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       192 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       193 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       194 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       195 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       196 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       197 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       198 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       199 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       200 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       201 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       202 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       203 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       204 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       205 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       206 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       207 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       208 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       209 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       210 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       211 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       212 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       213 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       214 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       215 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       216 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       217 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       218 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       219 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       220 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       221 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       222 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       223 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       224 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       225 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       226 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       227 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       228 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       229 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       230 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       231 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       232 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       233 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       234 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       235 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       236 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       237 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       238 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       239 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       240 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       241 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       242 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       243 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       244 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       245 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       246 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       247 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       248 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       249 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       250 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       251 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       252 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       253 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       254 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       255 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       256 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       257 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       258 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       259 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       260 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       261 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       262 1.00000E+00 0.00000E+00 0.00000E+00
+ -1       263 1.00000E+00 0.00000E+00 0.00000E+00
+ -3
+    3C                           204                                     1
+ -1         1   11    0    1
+ -2        59        60
+ -1         2   11    0    2
+ -2        59        61
+ -1         3   11    0    3
+ -2        59        62
+ -1         4   11    0    4
+ -2        59        63
+ -1         5   11    0    5
+ -2        59        64
+ -1         6   11    0    6
+ -2        59        65
+ -1         7   11    0    7
+ -2        59        66
+ -1         8   11    0    8
+ -2        59        67
+ -1         9   11    0    9
+ -2        59        68
+ -1        10   11    0   10
+ -2        59        69
+ -1        11   11    0   11
+ -2        59        70
+ -1        12   11    0   12
+ -2        59        71
+ -1        13   11    0   13
+ -2        59        72
+ -1        14   11    0   14
+ -2        59        73
+ -1        15   11    0   15
+ -2        59        74
+ -1        16   11    0   16
+ -2        59        75
+ -1        17   11    0   17
+ -2        59        76
+ -1        18   11    0   18
+ -2        59        77
+ -1        19   11    0   19
+ -2        59        78
+ -1        20   11    0   20
+ -2        59        79
+ -1        21   11    0   21
+ -2        59        80
+ -1        22   11    0   22
+ -2        59        81
+ -1        23   11    0   23
+ -2        59        82
+ -1        24   11    0   24
+ -2        59        83
+ -1        25   11    0   25
+ -2        59        84
+ -1        26   11    0   26
+ -2        59        85
+ -1        27   11    0   27
+ -2        59        86
+ -1        28   11    0   28
+ -2        59        87
+ -1        29   11    0   29
+ -2        59        88
+ -1        30   11    0   30
+ -2        59        89
+ -1        31   11    0   31
+ -2        59        90
+ -1        32   11    0   32
+ -2        59        91
+ -1        33   11    0   33
+ -2        59        92
+ -1        34   11    0   34
+ -2        59        93
+ -1        35   11    0   35
+ -2        59        94
+ -1        36   11    0   36
+ -2        59        95
+ -1        37   11    0   37
+ -2        59        96
+ -1        38   11    0   38
+ -2        59        97
+ -1        39   11    0   39
+ -2        59        98
+ -1        40   11    0   40
+ -2        59        99
+ -1        41   11    0   41
+ -2        59       100
+ -1        42   11    0   42
+ -2        59       101
+ -1        43   11    0   43
+ -2        59       102
+ -1        44   11    0   44
+ -2        59       103
+ -1        45   11    0   45
+ -2        59       104
+ -1        46   11    0   46
+ -2        59       105
+ -1        47   11    0   47
+ -2        59       106
+ -1        48   11    0   48
+ -2        59       107
+ -1        49   11    0   49
+ -2        59       108
+ -1        50   11    0   50
+ -2        59       109
+ -1        51   11    0   51
+ -2        59       110
+ -1        52   11    0   52
+ -2        59       111
+ -1        53   11    0   53
+ -2        59       112
+ -1        54   11    0   54
+ -2        59       113
+ -1        55   11    0   55
+ -2        59       114
+ -1        56   11    0   56
+ -2        59       115
+ -1        57   11    0   57
+ -2        59       116
+ -1        58   11    0   58
+ -2        59       117
+ -1        59   11    0   59
+ -2        59       118
+ -1        60   11    0   60
+ -2        59       119
+ -1        61   11    0   61
+ -2        59       120
+ -1        62   11    0   62
+ -2        59       121
+ -1        63   11    0   63
+ -2        59       122
+ -1        64   11    0   64
+ -2        59       123
+ -1        65   11    0   65
+ -2        59       124
+ -1        66   11    0   66
+ -2        59       125
+ -1        67   11    0   67
+ -2        59       126
+ -1        68   11    0   68
+ -2        59       127
+ -1        69   11    0   69
+ -2        59       128
+ -1        70   11    0   70
+ -2        59       129
+ -1        71   11    0   71
+ -2        59       130
+ -1        72   11    0   72
+ -2        59       131
+ -1        73   11    0   73
+ -2        59       132
+ -1        74   11    0   74
+ -2        59       133
+ -1        75   11    0   75
+ -2        59       134
+ -1        76   11    0   76
+ -2        59       135
+ -1        77   11    0   77
+ -2        59       136
+ -1        78   11    0   78
+ -2        59       137
+ -1        79   11    0   79
+ -2        59       138
+ -1        80   11    0   80
+ -2        59       139
+ -1        81   11    0   81
+ -2        59       140
+ -1        82   11    0   82
+ -2        59       141
+ -1        83   11    0   83
+ -2        59       142
+ -1        84   11    0   84
+ -2        59       143
+ -1        85   11    0   85
+ -2        59       144
+ -1        86   11    0   86
+ -2        59       145
+ -1        87   11    0   87
+ -2        59       146
+ -1        88   11    0   88
+ -2        59       147
+ -1        89   11    0   89
+ -2        59       148
+ -1        90   11    0   90
+ -2        59       149
+ -1        91   11    0   91
+ -2        59       150
+ -1        92   11    0   92
+ -2        59       151
+ -1        93   11    0   93
+ -2        59       152
+ -1        94   11    0   94
+ -2        59       153
+ -1        95   11    0   95
+ -2        59       154
+ -1        96   11    0   96
+ -2        59       155
+ -1        97   11    0   97
+ -2        59       156
+ -1        98   11    0   98
+ -2        59       157
+ -1        99   11    0   99
+ -2        59       158
+ -1       100   11    0  100
+ -2        59       159
+ -1       101   11    0  101
+ -2        59       160
+ -1       102   11    0  102
+ -2        59       161
+ -1       103   11    0  103
+ -2        59       162
+ -1       104   11    0  104
+ -2        59       163
+ -1       105   11    0  105
+ -2        59       164
+ -1       106   11    0  106
+ -2        59       165
+ -1       107   11    0  107
+ -2        59       166
+ -1       108   11    0  108
+ -2        59       167
+ -1       109   11    0  109
+ -2        59       168
+ -1       110   11    0  110
+ -2        59       169
+ -1       111   11    0  111
+ -2        59       170
+ -1       112   11    0  112
+ -2        59       171
+ -1       113   11    0  113
+ -2        59       172
+ -1       114   11    0  114
+ -2        59       173
+ -1       115   11    0  115
+ -2        59       174
+ -1       116   11    0  116
+ -2        59       175
+ -1       117   11    0  117
+ -2        59       176
+ -1       118   11    0  118
+ -2        59       177
+ -1       119   11    0  119
+ -2        59       178
+ -1       120   11    0  120
+ -2        59       179
+ -1       121   11    0  121
+ -2        59       180
+ -1       122   11    0  122
+ -2        59       181
+ -1       123   11    0  123
+ -2        59       182
+ -1       124   11    0  124
+ -2        59       183
+ -1       125   11    0  125
+ -2        59       184
+ -1       126   11    0  126
+ -2        59       185
+ -1       127   11    0  127
+ -2        59       186
+ -1       128   11    0  128
+ -2        59       187
+ -1       129   11    0  129
+ -2        59       188
+ -1       130   11    0  130
+ -2        59       189
+ -1       131   11    0  131
+ -2        59       190
+ -1       132   11    0  132
+ -2        59       191
+ -1       133   11    0  133
+ -2        59       192
+ -1       134   11    0  134
+ -2        59       193
+ -1       135   11    0  135
+ -2        59       194
+ -1       136   11    0  136
+ -2        59       195
+ -1       137   11    0  137
+ -2        59       196
+ -1       138   11    0  138
+ -2        59       197
+ -1       139   11    0  139
+ -2        59       198
+ -1       140   11    0  140
+ -2        59       199
+ -1       141   11    0  141
+ -2        59       200
+ -1       142   11    0  142
+ -2        59       201
+ -1       143   11    0  143
+ -2        59       202
+ -1       144   11    0  144
+ -2        59       203
+ -1       145   11    0  145
+ -2        59       204
+ -1       146   11    0  146
+ -2        59       205
+ -1       147   11    0  147
+ -2        59       206
+ -1       148   11    0  148
+ -2        59       207
+ -1       149   11    0  149
+ -2        59       208
+ -1       150   11    0  150
+ -2        59       209
+ -1       151   11    0  151
+ -2        59       210
+ -1       152   11    0  152
+ -2        59       211
+ -1       153   11    0  153
+ -2        59       212
+ -1       154   11    0  154
+ -2        59       213
+ -1       155   11    0  155
+ -2        59       214
+ -1       156   11    0  156
+ -2        59       215
+ -1       157   11    0  157
+ -2        59       216
+ -1       158   11    0  158
+ -2        59       217
+ -1       159   11    0  159
+ -2        59       218
+ -1       160   11    0  160
+ -2        59       219
+ -1       161   11    0  161
+ -2        59       220
+ -1       162   11    0  162
+ -2        59       221
+ -1       163   11    0  163
+ -2        59       222
+ -1       164   11    0  164
+ -2        59       223
+ -1       165   11    0  165
+ -2        59       224
+ -1       166   11    0  166
+ -2        59       225
+ -1       167   11    0  167
+ -2        59       226
+ -1       168   11    0  168
+ -2        59       227
+ -1       169   11    0  169
+ -2        59       228
+ -1       170   11    0  170
+ -2        59       229
+ -1       171   11    0  171
+ -2        59       230
+ -1       172   11    0  172
+ -2        59       231
+ -1       173   11    0  173
+ -2        59       232
+ -1       174   11    0  174
+ -2        59       233
+ -1       175   11    0  175
+ -2        59       234
+ -1       176   11    0  176
+ -2        59       235
+ -1       177   11    0  177
+ -2        59       236
+ -1       178   11    0  178
+ -2        59       237
+ -1       179   11    0  179
+ -2        59       238
+ -1       180   11    0  180
+ -2        59       239
+ -1       181   11    0  181
+ -2        59       240
+ -1       182   11    0  182
+ -2        59       241
+ -1       183   11    0  183
+ -2        59       242
+ -1       184   11    0  184
+ -2        59       243
+ -1       185   11    0  185
+ -2        59       244
+ -1       186   11    0  186
+ -2        59       245
+ -1       187   11    0  187
+ -2        59       246
+ -1       188   11    0  188
+ -2        59       247
+ -1       189   11    0  189
+ -2        59       248
+ -1       190   11    0  190
+ -2        59       249
+ -1       191   11    0  191
+ -2        59       250
+ -1       192   11    0  192
+ -2        59       251
+ -1       193   11    0  193
+ -2        59       252
+ -1       194   11    0  194
+ -2        59       253
+ -1       195   11    0  195
+ -2        59       254
+ -1       196   11    0  196
+ -2        59       255
+ -1       197   11    0  197
+ -2        59       256
+ -1       198   11    0  198
+ -2        59       257
+ -1       199   11    0  199
+ -2        59       258
+ -1       200   11    0  200
+ -2        59       259
+ -1       201   11    0  201
+ -2        59       260
+ -1       202   11    0  202
+ -2        59       261
+ -1       203   11    0  203
+ -2        59       262
+ -1       204   11    0  204
+ -2        59       263
+ -3
+    1PSTEP                         1           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                9.685944E+03                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         1                                  
+  100CL  101 15.66358315           0                     2    1MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         2           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                1.187305E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         2                                  
+  100CL  102 17.34208599           0                     2    2MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         3           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                1.792892E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         3                                  
+  100CL  103 21.31067544           0                     2    3MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         4           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                3.944493E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         4                                  
+  100CL  104 31.60936056           0                     2    4MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         5           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                4.307240E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         5                                  
+  100CL  105 33.03084262           0                     2    5MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         6           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                5.292043E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         6                                  
+  100CL  106 36.61270382           0                     2    6MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         7           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                7.007897E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         7                                  
+  100CL  107 42.13218583           0                     2    7MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         8           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                8.422746E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         8                                  
+  100CL  108 46.18989717           0                     2    8MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                         9           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                9.827444E+04                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                         9                                  
+  100CL  109 49.89309171           0                     2    9MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        10           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                1.264241E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        10                                  
+  100CL  110 56.58939308           0                     2   10MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        11           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                1.363119E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        11                                  
+  100CL  111 58.76071082           0                     2   11MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        12           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                1.812973E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        12                                  
+  100CL  112 67.76661413           0                     2   12MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        13           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                2.217684E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        13                                  
+  100CL  113 74.94971815           0                     2   13MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        14           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                2.222222E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        14                                  
+  100CL  114 75.02635967           0                     2   14MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        15           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                2.389223E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        15                                  
+  100CL  115 77.79442205           0                     2   15MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        16           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                2.410122E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        16                                  
+  100CL  116 78.13392754           0                     2   16MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        17           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                2.562302E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        17                                  
+  100CL  117 80.56293887           0                     2   17MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+    1PSTEP                        18           1           1          
+    1PGM                1.000000E+00                                  
+    1PGK                2.779173E+05                                  
+    1PHID                         -1                                  
+    1PSUBC                         0                                  
+    1PMODE                        18                                  
+  100CL  118 83.90308548           0                     2   18MODAL      1
+ -4  DISP        4    1
+ -5  D1          1    2    1    0
+ -5  D2          1    2    2    0
+ -5  D3          1    2    3    0
+ -5  ALL         1    2    0    0    1ALL
+ -3
+ 9999

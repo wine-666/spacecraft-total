@@ -1,0 +1,6 @@
+release:
+  frozen_interfaces:
+  - id: simulation_backend_contract
+    path: configs/simulation.yaml
+  - id: material_property_contract
+    path: configs/materials.yaml

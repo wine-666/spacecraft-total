@@ -1,0 +1,43 @@
+Create CoordinateSystem SunInertial;
+SunInertial.Origin = Sun;
+SunInertial.Axes = MJ2000Eq;
+
+Create Spacecraft Cubesat;
+Cubesat.DateFormat = UTCGregorian;
+Cubesat.Epoch = '01 Jan 2026 00:00:00.000';
+Cubesat.CoordinateSystem = SunInertial;
+Cubesat.DisplayStateType = Keplerian;
+Cubesat.SMA = 293211826.571999967098;
+Cubesat.ECC = 0.489795918367;
+Cubesat.INC = 0.000000000000;
+Cubesat.RAAN = 0.000000000000;
+Cubesat.AOP = 0.0;
+Cubesat.TA = 0.000000000000;
+
+Create ForceModel PointMassModel;
+PointMassModel.CentralBody = Sun;
+PointMassModel.PrimaryBodies = {};
+PointMassModel.PointMasses = {Sun};
+PointMassModel.SRP = Off;
+PointMassModel.RelativisticCorrection = Off;
+
+Create Propagator PointMassProp;
+PointMassProp.FM = PointMassModel;
+PointMassProp.Type = RungeKutta89;
+PointMassProp.InitialStepSize = 10;
+PointMassProp.Accuracy = 1e-12;
+PointMassProp.MinStep = 0.001;
+PointMassProp.MaxStep = 86400;
+PointMassProp.MaxStepAttempts = 50;
+PointMassProp.StopIfAccuracyIsViolated = true;
+
+Create ReportFile OrbitReport;
+OrbitReport.Filename = 'F:/cubeset/cubesat_mvp/tasks/psyche_sampling_concept/outputs/gmat/orbit_cross_check.txt';
+OrbitReport.Precision = 16;
+OrbitReport.WriteHeaders = false;
+OrbitReport.LeftJustify = false;
+OrbitReport.ZeroFill = false;
+
+BeginMissionSequence;
+Propagate PointMassProp(Cubesat) {Cubesat.ElapsedSecs = 43297844.937026746571};
+Report OrbitReport Cubesat.ElapsedSecs Cubesat.Sun.RMAG Cubesat.SunInertial.VMAG;

@@ -1,0 +1,11 @@
+# Independent engineering screen. No changes to the R4 hardware allocation.
+# Effective stiffness only; these are study variables, not supplier data.
+face_fraction_of_panel_mass: 0.40
+inboard_redistribution: 0.25
+nu: 0.33
+seam_width_mm: 120
+seam_ei_fraction: 0.10
+mesh_levels: [8, 16, 24, 32, 40]
+sensitivity_mesh: 16
+rigid_cut_hz: 0.01
+

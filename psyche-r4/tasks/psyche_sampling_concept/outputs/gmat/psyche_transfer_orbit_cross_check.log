@@ -1,0 +1,35 @@
+GMAT Build Date: Mar 26 2026 15:02:55
+
+GMAT Log file set to F:\cubeset\cubesat_mvp\tasks\psyche_sampling_concept\outputs\baseline-nsb7c5od\gmat\run-tukgq_2m\psyche_transfer_orbit_cross_check.log
+The log file mode is create
+Moderator is updating data files...
+Moderator is creating core engine...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Setting nutation file to F:\program\env\GMAT\R2026a\data\planetary_coeff\NUTATION.DAT
+Setting leap seconds file to F:\program\env\GMAT\R2026a\data\time\tai-utc.dat
+2026-12-13 16:19:09 GMAT Moderator successfully created core engine
+
+Interpreting scripts from the file.
+***** file: F:\cubeset\cubesat_mvp\tasks\psyche_sampling_concept\outputs\baseline-nsb7c5od\gmat\run-tukgq_2m\psyche_transfer\orbit_cross_check.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel F:/program/env/GMAT/R2026a/data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel F:\program\env\GMAT\R2026a\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel F:\program\env\GMAT\R2026a\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel F:\program\env\GMAT\R2026a\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel F:\program\env\GMAT\R2026a\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel F:\program\env\GMAT\R2026a\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel F:\program\env\GMAT\R2026a\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel F:\program\env\GMAT\R2026a\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+
+Mission run completed.
+===> Total Run Time: 0.545 seconds
+
+========================================
+Moderator is deleting core engine...

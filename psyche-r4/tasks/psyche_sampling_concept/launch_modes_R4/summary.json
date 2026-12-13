@@ -1,0 +1,271 @@
+{
+  "status": "screen only, no launcher compliance decision",
+  "mass_kg": 2085.3360210000046,
+  "stowed_cg_m": [
+    0.008095101139577884,
+    -0.014959097527389094,
+    0.07848193184873234
+  ],
+  "stowed_inertia_kg_m2": [
+    [
+      4090.1658955388725,
+      1.9968421283454063,
+      22.65780992597007
+    ],
+    [
+      1.9968421283454063,
+      3290.528875911784,
+      775.1055058185425
+    ],
+    [
+      22.65780992597007,
+      775.1055058185425,
+      3122.226530778213
+    ]
+  ],
+  "axes": "Z longitudinal assumed",
+  "feet_m": [
+    [
+      -0.868,
+      -1.25,
+      -1.25
+    ],
+    [
+      -0.868,
+      1.25,
+      -1.25
+    ],
+    [
+      0.868,
+      -1.25,
+      -1.25
+    ],
+    [
+      0.868,
+      1.25,
+      -1.25
+    ]
+  ],
+  "external_column_box_hits": [],
+  "lowest_z_m": -1.77,
+  "wings": {
+    "port": {
+      "center": [
+        -1.8205,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.10599999999999987,
+        5.0,
+        2.5
+      ],
+      "locks": [
+        [
+          -1.75875,
+          -1.7999999999999998,
+          -1.0
+        ],
+        [
+          -1.75875,
+          -1.7999999999999998,
+          1.0
+        ],
+        [
+          -1.75875,
+          1.7999999999999998,
+          -1.0
+        ],
+        [
+          -1.75875,
+          1.7999999999999998,
+          1.0
+        ]
+      ]
+    },
+    "starboard": {
+      "center": [
+        1.8205,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.10599999999999987,
+        5.0,
+        2.5
+      ],
+      "locks": [
+        [
+          1.75875,
+          -1.7999999999999998,
+          -1.0
+        ],
+        [
+          1.75875,
+          -1.7999999999999998,
+          1.0
+        ],
+        [
+          1.75875,
+          1.7999999999999998,
+          -1.0
+        ],
+        [
+          1.75875,
+          1.7999999999999998,
+          1.0
+        ]
+      ]
+    }
+  },
+  "rigidity": {
+    "EA": 716174516.971698,
+    "GJ": 349629336.2750117,
+    "GAx": 60188150.92997304,
+    "GAy": 155202681.24196622,
+    "EIx": 1075490110.8986313,
+    "EIy": 439063448.3133327,
+    "effective_web_area_m2": 0.0071973349390451555,
+    "effective_closure_area_m2": 0.0027911520480078155
+  },
+  "rails": {
+    "tank": {
+      "geometry": {
+        "span_mm": 1500,
+        "pad_spacing_mm": 900,
+        "rail_offsets_y_mm": [
+          -380,
+          380
+        ],
+        "rail_center_z_mm": -835
+      },
+      "pad_stiffness_N_m": [
+        [
+          [
+            398469312.6551983,
+            -364554666.6666667
+          ],
+          [
+            -364554666.6666667,
+            398469312.6551983
+          ]
+        ],
+        [
+          [
+            24349982.49779437,
+            -15854806.642159123
+          ],
+          [
+            -15854806.642159125,
+            24349982.49779437
+          ]
+        ],
+        [
+          [
+            26535399.25126513,
+            -17084736.371361393
+          ],
+          [
+            -17084736.371361393,
+            26535399.251265135
+          ]
+        ]
+      ]
+    },
+    "return_mount": {
+      "geometry": {
+        "span_mm": 1250,
+        "pad_spacing_mm": 800,
+        "rail_offsets_y_mm": [
+          -400,
+          400
+        ],
+        "rail_center_z_mm": 1220
+      },
+      "pad_stiffness_N_m": [
+        [
+          [
+            429853404.0394565,
+            -410124000.0
+          ],
+          [
+            -410124000.0,
+            429853404.0394565
+          ]
+        ],
+        [
+          [
+            23051807.713092458,
+            -12334267.466433378
+          ],
+          [
+            -12334267.466433378,
+            23051807.713092458
+          ]
+        ],
+        [
+          [
+            24080889.19784619,
+            -12655379.876104034
+          ],
+          [
+            -12655379.876104034,
+            24080889.19784619
+          ]
+        ]
+      ]
+    }
+  },
+  "config": {
+    "launcher": null,
+    "requirements_hz": {
+      "X": null,
+      "Y": null,
+      "Z": null
+    },
+    "axis": "Z",
+    "base_z_m": -1.25,
+    "base_xy_half_m": [
+      0.868,
+      1.25
+    ],
+    "base_per_point_MN_m": [
+      25,
+      25,
+      50
+    ],
+    "lock_per_point_MN_m": [
+      5,
+      5,
+      5
+    ],
+    "web_x_m": 0.868,
+    "web_depth_m": 3.4,
+    "web_height_m": 2.55,
+    "web_elastic_efficiency": 0.55,
+    "closure_equivalent_kg": 40,
+    "closure_efficiency": 0.5,
+    "nu": 0.33,
+    "shear_factor": 0.8,
+    "first_participating_fraction": 0.05,
+    "mesh_divisions": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "ccx_modes": 18
+  },
+  "sources": {
+    "tasks/psyche_sampling_concept/launch_modes.yaml": "4edf03229f172c209a7f1a1afe5e87dd1594c7bfadc1ec40b639e174eefcfbe3",
+    "tasks/psyche_sampling_concept/outputs/cad/launch_stowed.step": "19a65783b2f0291cfe87cdf11085f0a3f88bf5104d4306c4d9110fe8bed8e0f8",
+    "tasks/psyche_sampling_concept/mechanics_R4/geometry.json": "e3219294afa15416c2b4a06db7a60548ee7d0bacc7bad98e8262e6dd666f3157",
+    "tasks/psyche_sampling_concept/outputs/baseline.json": "cc585311b0c2d3ecc3e013f4c3b32be13f12e8b038cb8ae2c532b6e769f9f09b",
+    "tasks/psyche_sampling_concept/inputs/baseline.yaml": "c115a7fb1e14d0a80c9278af1ef013ddb0da1c90e18e6e20eb3d84b1603077c6",
+    "tasks/psyche_sampling_concept/mission_merge_v5_2/mission_candidate.json": "9147d14b8765efa5cc944be3864badc87000a2a7cec19454645a9d7ddc1cb463",
+    "tasks/psyche_sampling_concept/modal_screen.yaml": "21b4fe2b0a51fdc737b02fd7d12774ffd1672a43eeb334efe54d6aa4aa030b46",
+    "scripts/missions/run_psyche_launch_modes.py": "7a3b613052fc2605aae5f94076b71895d81c7b2e10e48f48047cfad49d568a01",
+    "configs/materials.yaml": "b5944d663b1cd8b8f19301dcdb416569c4f7ab491a507a2977ae4ea5e4738d0a",
+    "scripts/missions/run_psyche_modal.py": "2e8557073308a9b8c39a54914e4b8129612f9beb313f0403b56cb70fc45dfe2f"
+  }
+}

@@ -1,0 +1,48 @@
+# R4 结果补充。未求解用 null 并在 notes.md 说明，实际为零才填 0。
+baseline_revision: R4
+orbit_inputs_sha256: "47767231bc7893ca8728f0a84cf6103d1c87406aca3cd2fc19f72e7aa53fe018"
+case_id: null  # 与目录名、solutions.csv 和各时序 case 一致
+# 按轨迹实际采用的质量填写。运载允许值填在 orbit_response.yaml。
+departure:
+  separation_mass_kg: null
+  xenon_loaded_kg: null
+  xenon_reserve_kg: null  # 仅指本解计入的可用余量，和推荐值可能不同
+  xenon_unusable_kg: null  # 不含在可用余量内
+  xenon_after_rendezvous_used_kg: null  # 标称轨迹，交会后至主平台任务结束
+  other_xenon_remaining_kg: null  # 以上余量、残余外的未用装填
+  near_surface_chemical_loaded_kg: null
+  engine_on_time_s: null  # 上面级分离至交会
+  minimum_generation_while_thrusting_w: null
+  launch_utc: null
+  separation_tdb: null
+  rendezvous_tdb: null
+surface:
+  touchdown_tdb: null
+  touchdown_usable_wh: null
+  first_cycle_start_usable_wh: null
+  minimum_usable_wh: null  # 说明所覆盖时段及锚定、等窗负载假设
+  completed_cycles: null
+  data_sent_mbit: null
+  work_and_downlink_h: null
+  wait_to_departure_h: null
+independent_return:
+  departure_tdb: null
+  departure_mass_kg: null  # 含样品，不含转接
+  propellant_loaded_kg: null
+  propellant_remaining_kg: null  # 全部机动后含残余，禁止再加到三段消耗中
+  cruise_duration_days: null
+  required_thrust_n: null
+  required_peak_bus_w: null  # 含返回器自身平台
+  required_solar_area_m2: null
+  required_usable_battery_wh: null
+  capsule_separation_tdb: null
+  capsule_with_sample_kg: null
+  entry_utc: null
+  carrier_flyby_altitude_km: null
+# 其他文件请在 notes.md 登记，未执行的分支可留 null 并说明。
+files:
+  phase_budget: phase_budget.csv
+  approach: approach.csv
+  abort: abort.csv
+  carrier: carrier.csv
+  capsule: capsule.csv

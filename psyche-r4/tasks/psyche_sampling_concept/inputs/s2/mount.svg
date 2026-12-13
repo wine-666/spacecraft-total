@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1110" viewBox="-550 -550 1100 1110">
+<rect x="-550" y="-550" width="1100" height="1110" fill="#f6f9fb"/>
+<g font-family="Microsoft YaHei" font-size="21" fill="#173854" text-anchor="middle">
+<text y="-501" font-size="28">S2　安装面俯视　｜　+Y ↑　+X →　单位 mm</text>
+<g stroke="#183e59" fill="#d4e1eb" stroke-width="2"><rect x="-440" y="-460" width="880" height="920"/><rect x="-410" y="-410" width="820" height="820" fill="white"/>
+<circle cx="-395" cy="-435" r="5.5"/><circle cx="395" cy="-435" r="5.5"/><circle cx="-395" cy="435" r="5.5"/><circle cx="395" cy="435" r="5.5"/>
+<rect x="144" y="-410" width="266" height="820" fill="#e6f3ef"/>
+<rect x="200" y="-410" width="220" height="290" fill="#a5d7cb"/>
+<rect x="220" y="132.5" width="180" height="145" fill="#ffd881"/>
+<circle cx="310" cy="205" r="34" fill="white"/>
+<rect x="-400" y="-300" width="450" height="600" fill="#eef5ff" stroke-dasharray="8 5"/>
+<path d="M-100 -410v20 M100 -410v20" stroke-width="20"/>
+<path d="M-410 0H410 M0 -410V410" stroke-dasharray="8 7" stroke-width="1" fill="none"/></g>
+<text y="-428">4 × Ø11　孔心 (±395, ±435)</text>
+<text x="-100" y="-357">J1 电源</text><text x="100" y="-357">J2 数据</text>
+<text x="-176" y="-40">刃口规划区 450 × 600</text><text x="-176" y="49">三层 × 十八铲</text>
+<text x="310" y="-255">尾料仓</text><text x="280" y="-30">推料　筛分　磁鼓</text><text x="310" y="213">P1</text><text x="310" y="315">精矿交接口</text>
+<text y="442">外框 880 × 920　安装面 Z = 0</text>
+<text y="513">P1 (310, −205)　｜　J1 / J2 (∓100, 410, −15)　｜　概念接口，禁止据此加工</text></g></svg>

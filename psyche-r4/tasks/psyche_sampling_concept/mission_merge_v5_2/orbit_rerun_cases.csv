@@ -1,0 +1,4 @@
+﻿case,status,chemical_kg,initial_guess_separation_kg,initial_guess_xe_kg,target_xe_at_handoff_kg,protected_xe_kg,return_departure_kg,xenon_screen_kg
+R20,fixed_input,20,2085.336021,545.3360209999998,18.728096550997293,15,270.0,557.1
+R40,sensitivity_only,40,2112.092913694938,552.0929136949379,18.728096550997293,15,270.0,557.1
+R50,sensitivity_only,50,2125.471360042407,555.4713600424069,18.728096550997293,15,270.0,557.1

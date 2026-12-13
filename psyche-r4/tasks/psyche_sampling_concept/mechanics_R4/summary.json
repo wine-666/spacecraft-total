@@ -1,0 +1,32 @@
+{
+  "scope": "candidate rigid hub with two continuous equivalent plates, not qualification",
+  "freeze": false,
+  "model": "integrated",
+  "first_elastic_hz": 0.1971018,
+  "period_s": 5.073520383882847,
+  "cases_including_benchmark": 32,
+  "same_hub_frequency_rise_pct": 13.627124076751551,
+  "fixed_wing_deflection_reduction_pct": 20.92615876410867,
+  "sources": {
+    "tasks/psyche_sampling_concept/modal_screen.yaml": "21b4fe2b0a51fdc737b02fd7d12774ffd1672a43eeb334efe54d6aa4aa030b46",
+    "tasks/psyche_sampling_concept/inputs/baseline.yaml": "c115a7fb1e14d0a80c9278af1ef013ddb0da1c90e18e6e20eb3d84b1603077c6",
+    "tasks/psyche_sampling_concept/outputs/baseline.json": "cc585311b0c2d3ecc3e013f4c3b32be13f12e8b038cb8ae2c532b6e769f9f09b",
+    "tasks/psyche_sampling_concept/mission_merge_v5_2/mission_candidate.json": "9147d14b8765efa5cc944be3864badc87000a2a7cec19454645a9d7ddc1cb463",
+    "configs/materials.yaml": "b5944d663b1cd8b8f19301dcdb416569c4f7ab491a507a2977ae4ea5e4738d0a",
+    "scripts/missions/run_psyche_modal.py": "2e8557073308a9b8c39a54914e4b8129612f9beb313f0403b56cb70fc45dfe2f",
+    "scripts/missions/psyche_load_path_cad.py": "fed8dfba2134fd7699a63b872ba6779edd96d7edf7886eb20abe33fc43dc9996",
+    "tasks/psyche_sampling_concept/outputs/cad/anchored_after_release.step": "1c2272d133937414f30ec06443dfe7934214d82aed3fb007585331710ab71220",
+    "tasks/psyche_sampling_concept/outputs/cad/attached_work.step": "6ecaf76510bb6e1a15ca19e51f2e537f1bf167e63919578e156c826deb5c6f04",
+    "tasks/psyche_sampling_concept/outputs/cad/cruise_deployed.step": "bcdc26a79f5afe6ec818ca5a3b76dab85a1b70ca26764dfbade7755d5dabf805",
+    "tasks/psyche_sampling_concept/outputs/cad/cruise_tank_envelope.step": "ee6abf8e012b9f8ff80a17125793460ca9aa1b9881363f82ab01b7ed75ea1a07",
+    "tasks/psyche_sampling_concept/outputs/cad/entry_capsule.step": "b7cf2b1e72cd3beda33a16179e6b7f2a44bb804d69dccc45bc2f53f6d5914b93",
+    "tasks/psyche_sampling_concept/outputs/cad/equipment_support_rails.step": "1237567d6e00d0e20952fb8cbef6244db89cd18aa0c458fa548fdf5477bb061b",
+    "tasks/psyche_sampling_concept/outputs/cad/high_gain_antenna.step": "44f523600ea56b305095fb7cab7a425288a9f79185a322a52447b99515792023",
+    "tasks/psyche_sampling_concept/outputs/cad/internal_equipment.step": "44e68d1ad7353ec97b084d8778d0df1b1248c66dfe658287fcdf6ce2ea633bce",
+    "tasks/psyche_sampling_concept/outputs/cad/launch_stowed.step": "19a65783b2f0291cfe87cdf11085f0a3f88bf5104d4306c4d9110fe8bed8e0f8",
+    "tasks/psyche_sampling_concept/outputs/cad/return_carrier.step": "54c0b3b397783a4e4b23925e7ac2cdc30599f10f2ab070020a4d2f68ca0c6947",
+    "tasks/psyche_sampling_concept/outputs/cad/sample_return_vehicle.step": "8724c2d26f8d363b88586543ab228d1489d84cb7e05e72b87c672b9fc2a88f86",
+    "tasks/psyche_sampling_concept/outputs/cad/sampling_transfer.step": "e15371c62e5ee95b5a04b17c98b5f38999e87423a8ea100c46771fb533568e08",
+    "tasks/psyche_sampling_concept/outputs/cad/tank_end_connections.step": "55663b8a61ac6c82d65c83ced159a95915d7deb639e44a0ed939e61435553138"
+  }
+}

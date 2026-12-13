@@ -1,0 +1,457 @@
+{
+  "status": "screens_only",
+  "descent": {
+    "assumed_start_mass_kg": 1558.7280965509972,
+    "duration_s": 10920.295764387549,
+    "used_kg": 94.65941680260585,
+    "missing_kg": 74.65941680260585,
+    "peak_n": 564.6055170611183,
+    "exhaustion": {
+      "time_s": 10499.16774410625,
+      "altitude_m": 19.202989377794438,
+      "radial_m_s": 0.04515517282567183,
+      "inertial_tangent_m_s": 125.70150973752676,
+      "surface_relative_tangent_m_s": 79.53097900078448
+    },
+    "shadow_end_wh": 785.8914035878897,
+    "min_constant_gen_for_2500wh_w": 536.8216691389396
+  },
+  "sites": [
+    {
+      "site": "eq0",
+      "start_tdb": "2034-09-29T22:25:40.028000",
+      "end_tdb": "2034-10-02T09:40:18.428000",
+      "anchor_end_wh": 2263.157894736837,
+      "start_wh": 2500,
+      "added_after_anchor_w": 0,
+      "max_constant_extra_w": 73.07349503576052,
+      "load_sweep": [
+        {
+          "additional_w": 0,
+          "minimum_wh": 1383.3615047595435,
+          "minimum_at_h": 4.7,
+          "reserve_margin_wh": 583.3615047595435,
+          "first_breach_h": null,
+          "end_wh": 2515.7333333333563,
+          "generated_wh": 33976.64044173478,
+          "demand_wh": 25853.2033333326,
+          "battery_loss_wh": 2275.22827441892,
+          "curtailed_wh": 5832.475500649413,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1574.674239899119,
+          "peak_discharge_bus_w": 480.0,
+          "residual_wh": 4.915818863082677e-10,
+          "feasible": true
+        },
+        {
+          "additional_w": 10,
+          "minimum_wh": 1340.9418140677972,
+          "minimum_at_h": 4.7,
+          "reserve_margin_wh": 540.9418140677972,
+          "first_breach_h": null,
+          "end_wh": 2489.8315789473654,
+          "generated_wh": 33976.64044173478,
+          "demand_wh": 26440.643333333504,
+          "battery_loss_wh": 2336.1200880392844,
+          "curtailed_wh": 5210.045441414825,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1564.6765095000258,
+          "peak_discharge_bus_w": 490.0,
+          "residual_wh": -2.000888343900442e-10,
+          "feasible": true
+        },
+        {
+          "additional_w": 20,
+          "minimum_wh": 1297.5453228397282,
+          "minimum_at_h": 4.7,
+          "reserve_margin_wh": 497.5453228397282,
+          "first_breach_h": null,
+          "end_wh": 2463.929824561375,
+          "generated_wh": 33976.64044173478,
+          "demand_wh": 27028.08333333399,
+          "battery_loss_wh": 2404.1773589943036,
+          "curtailed_wh": 4580.449924845383,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1554.6776442981438,
+          "peak_discharge_bus_w": 500.0,
+          "residual_wh": -2.7193891583010554e-10,
+          "feasible": true
+        },
+        {
+          "additional_w": 50,
+          "minimum_wh": 1167.3558491555239,
+          "minimum_at_h": 4.7,
+          "reserve_margin_wh": 367.35584915552386,
+          "first_breach_h": null,
+          "end_wh": 2386.2245614035364,
+          "generated_wh": 33976.64044173478,
+          "demand_wh": 28790.40333333386,
+          "battery_loss_wh": 2608.349171859833,
+          "curtailed_wh": 2691.663375138302,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1524.6821834750463,
+          "peak_discharge_bus_w": 530.0,
+          "residual_wh": -7.53516360418871e-10,
+          "feasible": true
+        }
+      ],
+      "work_and_tx_h": 58.744,
+      "energy": {
+        "minimum_wh": 1383.3615047595435,
+        "minimum_at_h": 4.7,
+        "reserve_margin_wh": 583.3615047595435,
+        "first_breach_h": null,
+        "end_wh": 2515.7333333333563,
+        "generated_wh": 33976.64044173478,
+        "demand_wh": 25853.2033333326,
+        "battery_loss_wh": 2275.22827441892,
+        "curtailed_wh": 5832.475500649413,
+        "unmet_wh": 0.0,
+        "peak_charge_bus_w": 1574.674239899119,
+        "peak_discharge_bus_w": 480.0,
+        "residual_wh": 4.915818863082677e-10,
+        "feasible": true
+      },
+      "scheduled_cycles": [
+        {
+          "site": "eq0",
+          "end_tdb": "2034-09-30T00:40:40.028000",
+          "available_wh": 2363.361504759544,
+          "cycles": 1,
+          "sample_kg": 0.9,
+          "residue_kg": 3.15
+        },
+        {
+          "site": "eq0",
+          "end_tdb": "2034-09-30T09:04:11.228000",
+          "available_wh": 2605.1091982646662,
+          "cycles": 2,
+          "sample_kg": 1.8,
+          "residue_kg": 6.3
+        },
+        {
+          "site": "eq0",
+          "end_tdb": "2034-09-30T17:27:42.428000",
+          "available_wh": 2601.9141175234454,
+          "cycles": 3,
+          "sample_kg": 2.7,
+          "residue_kg": 9.45
+        },
+        {
+          "site": "eq0",
+          "end_tdb": "2034-10-01T01:51:13.628000",
+          "available_wh": 2605.5120506657095,
+          "cycles": 4,
+          "sample_kg": 3.6,
+          "residue_kg": 12.6
+        },
+        {
+          "site": "eq0",
+          "end_tdb": "2034-10-01T10:14:44.828000",
+          "available_wh": 2602.316525308784,
+          "cycles": 5,
+          "sample_kg": 4.5,
+          "residue_kg": 15.75
+        },
+        {
+          "site": "eq0",
+          "end_tdb": "2034-10-01T18:38:16.028000",
+          "available_wh": 2605.9140055325506,
+          "cycles": 6,
+          "sample_kg": 5.0,
+          "residue_kg": 19.3
+        }
+      ],
+      "gap_to_heliocentric_start_days": 624.0456368402778,
+      "standby_only_reference_wh_per_rotation": -1678.3999999999996,
+      "standby_only_reference_breach_tdb": "2035-04-22T08:03:06.428"
+    },
+    {
+      "site": "S25",
+      "start_tdb": "2034-09-29T22:25:40.028000",
+      "end_tdb": "2034-10-01T21:05:01.628000",
+      "anchor_end_wh": 2263.157894736837,
+      "start_wh": 2500,
+      "added_after_anchor_w": 0,
+      "max_constant_extra_w": 12.647408296322393,
+      "load_sweep": [
+        {
+          "additional_w": 0,
+          "minimum_wh": 990.4178325348718,
+          "minimum_at_h": 25.676000000000002,
+          "reserve_margin_wh": 190.41783253487176,
+          "first_breach_h": null,
+          "end_wh": 2597.60000000002,
+          "generated_wh": 28280.738206182585,
+          "demand_wh": 21161.603333332892,
+          "battery_loss_wh": 1654.4149550397433,
+          "curtailed_wh": 5367.119917809594,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1573.8136139482249,
+          "peak_discharge_bus_w": 450.0,
+          "residual_wh": 3.369677870068699e-10,
+          "feasible": true
+        },
+        {
+          "additional_w": 10,
+          "minimum_wh": 840.5254276429955,
+          "minimum_at_h": 25.676000000000002,
+          "reserve_margin_wh": 40.52542764299551,
+          "first_breach_h": null,
+          "end_wh": 2573.8526315789436,
+          "generated_wh": 28280.738206182585,
+          "demand_wh": 21623.163333333574,
+          "battery_loss_wh": 1699.2400079234787,
+          "curtailed_wh": 4884.482233346821,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1563.8147499246484,
+          "peak_discharge_bus_w": 450.0,
+          "residual_wh": -2.332853910047561e-10,
+          "feasible": true
+        },
+        {
+          "additional_w": 20,
+          "minimum_wh": 687.4672522043624,
+          "minimum_at_h": 25.676000000000002,
+          "reserve_margin_wh": -112.53274779563765,
+          "first_breach_h": 25.40873472398536,
+          "end_wh": 2550.1052631578673,
+          "generated_wh": 28280.738206182585,
+          "demand_wh": 22084.72333333344,
+          "battery_loss_wh": 1751.0128734204764,
+          "curtailed_wh": 4394.896736270657,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1553.817021872867,
+          "peak_discharge_bus_w": 450.0,
+          "residual_wh": 1.432454155292362e-10,
+          "feasible": false
+        },
+        {
+          "additional_w": 50,
+          "minimum_wh": 138.56147807621792,
+          "minimum_at_h": 25.676000000000002,
+          "reserve_margin_wh": -661.4385219237821,
+          "first_breach_h": 8.836007579186225,
+          "end_wh": 2478.8631578947607,
+          "generated_wh": 28280.738206182585,
+          "demand_wh": 23469.40333333364,
+          "battery_loss_wh": 1906.3314699117054,
+          "curtailed_wh": 2926.14024504287,
+          "unmet_wh": 0.0,
+          "peak_charge_bus_w": 1523.8215657507772,
+          "peak_discharge_bus_w": 450.0,
+          "residual_wh": -3.9108272176235914e-10,
+          "feasible": false
+        }
+      ],
+      "work_and_tx_h": 46.156,
+      "energy": {
+        "minimum_wh": 990.4178325348718,
+        "minimum_at_h": 25.676000000000002,
+        "reserve_margin_wh": 190.41783253487176,
+        "first_breach_h": null,
+        "end_wh": 2597.60000000002,
+        "generated_wh": 28280.738206182585,
+        "demand_wh": 21161.603333332892,
+        "battery_loss_wh": 1654.4149550397433,
+        "curtailed_wh": 5367.119917809594,
+        "unmet_wh": 0.0,
+        "peak_charge_bus_w": 1573.8136139482249,
+        "peak_discharge_bus_w": 450.0,
+        "residual_wh": 3.369677870068699e-10,
+        "feasible": true
+      },
+      "scheduled_cycles": [
+        {
+          "site": "S25",
+          "end_tdb": "2034-09-30T00:40:40.028000",
+          "available_wh": 2375.2611029230966,
+          "cycles": 1,
+          "sample_kg": 0.9,
+          "residue_kg": 3.15
+        },
+        {
+          "site": "S25",
+          "end_tdb": "2034-09-30T04:52:25.628000",
+          "available_wh": 1841.686654897262,
+          "cycles": 2,
+          "sample_kg": 1.8,
+          "residue_kg": 6.3
+        },
+        {
+          "site": "S25",
+          "end_tdb": "2034-09-30T13:15:56.828000",
+          "available_wh": 2704.0783316087036,
+          "cycles": 3,
+          "sample_kg": 2.7,
+          "residue_kg": 9.45
+        },
+        {
+          "site": "S25",
+          "end_tdb": "2034-09-30T17:27:42.428000",
+          "available_wh": 2163.8953786662337,
+          "cycles": 4,
+          "sample_kg": 3.6,
+          "residue_kg": 12.6
+        },
+        {
+          "site": "S25",
+          "end_tdb": "2034-09-30T21:39:28.028000",
+          "available_wh": 1629.9777838440032,
+          "cycles": 5,
+          "sample_kg": 4.5,
+          "residue_kg": 15.75
+        },
+        {
+          "site": "S25",
+          "end_tdb": "2034-10-01T06:02:59.228000",
+          "available_wh": 2711.1554585330964,
+          "cycles": 6,
+          "sample_kg": 5.0,
+          "residue_kg": 19.3
+        }
+      ],
+      "gap_to_heliocentric_start_days": 624.5701368402778,
+      "standby_only_reference_wh_per_rotation": 994.1047171308711,
+      "standby_only_reference_breach_tdb": null
+    }
+  ],
+  "return_arc": {
+    "start_tdb": "2036-06-17T10:46:01.451",
+    "end_tdb": "2038-08-26T10:46:01.451",
+    "start_rv": [
+      -208185706.66536367,
+      385674803.94996005,
+      -12433579.436095973,
+      -16.27629258895942,
+      -6.005647288686424,
+      0.7245493202209706
+    ],
+    "end_rv": [
+      134135883.64642483,
+      -70323264.99070498,
+      355722.82070699026,
+      15.030906179402882,
+      33.09867359201938,
+      -1.9927666752080977
+    ],
+    "frame": "Sun/J2000Ec",
+    "end_array_normal": null,
+    "duration_h": 19200.0,
+    "mass_start_kg": 249.32484132252532,
+    "mass_end_kg": 194.20595721446773,
+    "engine": {
+      "on_s": 32431896.290999997,
+      "continuous_s": 0.0,
+      "longest_s": 30240000.0,
+      "starts": 4,
+      "impulse_ns": 972956.8887300002,
+      "throughput_kg": 55.118884109252534
+    },
+    "peak_w": 650.0,
+    "start_usable_wh": null,
+    "min_usable_wh": null,
+    "end_usable_wh": null,
+    "generated_wh": 28207941.903651938,
+    "demand_wh": 7384430.040416745,
+    "thrust_power_margin_w": 23.78780818771918,
+    "duty": 0.46921146254340274,
+    "intervals": [
+      {
+        "start_tdb": "2036-06-17T10:46:01.451",
+        "thrusting": true,
+        "duration_h": 240.0,
+        "initial_kg": 249.32484132252532,
+        "generated_wh": 195598.43709163144,
+        "demand_wh": 156000.0,
+        "end_tdb": "2036-06-27T10:46:01.451",
+        "final_kg": 247.85644997583424
+      },
+      {
+        "start_tdb": "2036-06-27T10:46:01.451",
+        "thrusting": false,
+        "duration_h": 247.36256944444446,
+        "initial_kg": 247.85644997583424,
+        "generated_wh": 199659.60030645062,
+        "demand_wh": 37104.385416666664,
+        "end_tdb": "2036-07-07T18:07:46.701",
+        "final_kg": 247.85644997583424
+      },
+      {
+        "start_tdb": "2036-07-07T18:07:46.701",
+        "thrusting": true,
+        "duration_h": 225.27486111111105,
+        "initial_kg": 247.85644997583424,
+        "generated_wh": 180161.53888786933,
+        "demand_wh": 146428.65972222225,
+        "end_tdb": "2036-07-17T03:24:16.201",
+        "final_kg": 246.47815140739417
+      },
+      {
+        "start_tdb": "2036-07-17T03:24:16.201",
+        "thrusting": false,
+        "duration_h": 7.3625694444444445,
+        "initial_kg": 246.47815140739417,
+        "generated_wh": 5859.959849637233,
+        "demand_wh": 1104.3854166666667,
+        "end_tdb": "2036-07-17T10:46:01.451",
+        "final_kg": 246.47815140739417
+      },
+      {
+        "start_tdb": "2036-07-17T10:46:01.451",
+        "thrusting": true,
+        "duration_h": 8400.0,
+        "initial_kg": 246.47815140739417,
+        "generated_wh": 6151988.688985694,
+        "demand_wh": 5460000.0,
+        "end_tdb": "2037-07-02T10:46:01.451",
+        "final_kg": 195.0844542732183
+      },
+      {
+        "start_tdb": "2037-07-02T10:46:01.451",
+        "thrusting": false,
+        "duration_h": 48.207390277777776,
+        "initial_kg": 195.0844542732183,
+        "generated_wh": 36767.97720684488,
+        "demand_wh": 7231.1085416666665,
+        "end_tdb": "2037-07-04T10:58:28.056",
+        "final_kg": 195.0844542732183
+      },
+      {
+        "start_tdb": "2037-07-04T10:58:28.056",
+        "thrusting": true,
+        "duration_h": 143.5852197222222,
+        "initial_kg": 195.0844542732183,
+        "generated_wh": 110038.61492462023,
+        "demand_wh": 93330.39281944443,
+        "end_tdb": "2037-07-10T10:33:34.847",
+        "final_kg": 194.20595721446773
+      },
+      {
+        "start_tdb": "2037-07-10T10:33:34.847",
+        "thrusting": false,
+        "duration_h": 9888.207390000098,
+        "initial_kg": 194.20595721446773,
+        "generated_wh": 21327867.0863992,
+        "demand_wh": 1483231.108500011,
+        "end_tdb": "2038-08-26T10:46:01.451",
+        "final_kg": 194.20595721446773
+      }
+    ]
+  },
+  "earth_restart": {
+    "start_tdb": "2036-06-17T10:46:01.451",
+    "start_kg": 249.32484132252532,
+    "used_kg": 55.118884108057586,
+    "pre_release_kg": 194.20595721446773,
+    "post_release_kg": 139.20595721446773,
+    "diversion_kg": 1.3244457766255096,
+    "left_kg": 12.88151143784222,
+    "above_reserve_kg": 8.733041794062984,
+    "entry_tdb": "2038-08-28T10:46:01.451",
+    "entry_speed_km_s": 13.215736358090359,
+    "gamma_deg": -8.00000064086836,
+    "min_normal_area_m2": 20.292718965057748,
+    "peak_bus_w": 650.0
+  }
+}

@@ -1,0 +1,88 @@
+interface_version: v1
+provider_revision: S2-concept
+attachments:
+  stowed_step: stowed.step
+  deployed_and_swept_volume_step:
+  - working.step
+  - sweep.step
+  mounting_and_connector_drawing: mount.svg
+  load_time_history_and_cases: loads.csv
+  power_time_history_and_modes: power.csv
+mechanical:
+  local_to_spacecraft_transform: R=I, t=[0,0,-1300] mm
+  mass_including_drive_and_collection_hardware_kg: 78
+  included_items:
+  - 主框及安装座
+  - XY桥架和电机
+  - 升降驱动和套筒
+  - 铲斗及闸板
+  - 缓冲推板与罩
+  - 分级给料
+  - 磁鼓及屏蔽
+  - 分流与输送
+  - 尾仓与压板
+  - 精仓及交接阀
+  - 控制与传感
+  - 电源线束
+  - 锁紧防尘热控
+  center_of_mass_mm:
+  - 169.577
+  - -28.91
+  - -205.59
+  inertia_tensor_kg_m2:
+  - - 2.8804
+    - 0.2921
+    - 1.2285
+  - - 0.2921
+    - 3.7597
+    - 0.1026
+  - - 1.2285
+    - 0.1026
+    - 3.8421
+  stowed_envelope_xyz_mm:
+  - 880
+  - 920
+  - 470
+  work_envelope_xyz_mm:
+  - 880
+  - 920
+  - 850
+  force_moment_reference_point_mm:
+  - 0
+  - 0
+  - 0
+  nominal_force_xyz_n:
+  - 10
+  - 0
+  - 15
+  nominal_moment_xyz_nm:
+  - -3.75
+  - -9.25
+  - 2.5
+  adverse_force_xyz_n:
+  - 30
+  - 0
+  - 35
+  adverse_moment_xyz_nm:
+  - -8.75
+  - -27.25
+  - 7.5
+  mass_basis: stowed dry lumped estimate; local CG inertia
+power_and_timing:
+  supply_voltage_and_protection: 28 V proposed, current limit and isolation
+  peak_power_w: 720
+  peak_duration_s: 2
+  cycle_energy_wh: 498.9417
+  cycle_duration_h: 1.5
+  standby_power_w: 0
+  transfer_payload_power_w: 85
+  transfer_duration_h: 0.25
+sample_and_data:
+  collected_per_nominal_cycle_kg: 1
+  demonstrated_container_capacity_kg: null
+  design_capacity_kg: 2
+  retained_fraction_after_transfer: 0.9
+  storage_and_loading_sequence: 设计说明.md §3
+  data_volume_mbit_per_batch: 180
+  telemetry_protocol_and_failure_flags: CAN-FD proposed; JAM, LEAK, LOW_GRADE, FULL,
+    TIMEOUT

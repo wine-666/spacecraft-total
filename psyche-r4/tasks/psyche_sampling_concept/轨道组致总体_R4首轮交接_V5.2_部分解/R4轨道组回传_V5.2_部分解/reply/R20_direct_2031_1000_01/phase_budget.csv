@@ -1,0 +1,2 @@
+﻿case,branch,vehicle,phase,start_tdb,end_tdb,m_start_kg,m_end_kg,m_in_kg,m_out_kg,tank_id,used_kg,remaining_kg,reserve_kg,unusable_kg,dv_m_s,on_time_s,duty_fraction,peak_bus_w,min_usable_wh,constraint_gap
+R20_direct_2031_1000_01,common,stack,outbound,2031-11-04T22:55:40.028,2034-07-31T22:55:40.028,2085.336021,1558.7280965509974,0,0,Xe,526.6079244490027,18.728096550997293,15,,5137.779518614546,61971115.227814,0.717258278099699,2900,,post-rendezvous not closed

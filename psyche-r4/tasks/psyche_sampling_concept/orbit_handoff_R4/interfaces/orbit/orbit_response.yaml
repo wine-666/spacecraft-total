@@ -1,0 +1,38 @@
+# Copy and fill. Leave unknown values null and attach the supporting files.
+interface_version: v1
+provider_revision: null
+model_and_ephemeris: null
+time_scale_and_epoch: null
+position_frame_and_origin: null
+attachments:
+  outbound_ephemeris_file: null
+  thrust_power_and_propellant_history_file: null
+  earth_sun_and_site_window_file: null
+  return_trajectory_file: null
+  column_definitions_and_units_file: null
+outbound:
+  launch_window: null
+  c3_km2_s2: null
+  allowed_separation_mass_kg: null
+  duration_days: null
+  cruise_consumption_excluding_reserve_kg: null
+  recommended_reserve_kg: null
+  thrust_n: null
+  specific_impulse_s: null
+  full_thrust_electrical_w: null
+  peak_sun_distance_au: null
+  arrival_state_km_and_km_s: null
+site_and_approach:
+  site_coordinates_and_reference_frame: null
+  effective_gravity_m_s2: null
+  approach_and_abort_boundary: null
+  propellant_allocation_kg: null
+return:
+  surface_departure_delta_v_m_s: null
+  cruise_and_correction_delta_v_m_s: null
+  diversion_delta_v_m_s: null
+  propellant_by_stage_kg: null
+  entry_interface_epoch_and_state_km_and_km_s: null
+  entry_flight_path_angle_deg: null
+  allowed_entry_corridor_and_recovery_region: null
+  separation_and_flyby_constraints: null

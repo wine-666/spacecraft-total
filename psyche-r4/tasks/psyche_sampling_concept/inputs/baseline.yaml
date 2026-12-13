@@ -1,0 +1,257 @@
+# Numerical allocations are editable concept assumptions unless identified otherwise.
+transfer:
+  parking_altitude_km: 400
+  target_radius_au: 2.92
+  correction_allowance_m_s: 200
+  specific_impulse_s: 1800
+  thrust_n: 0.15
+  input_power_w: 2500
+  remaining_cruise_propellant_kg: 15
+  near_surface_propellant_allocation_kg: 20
+  external_cruise_consumption_kg: null  # Optional replacement from the trajectory team.
+  cruise_sizing:
+    planning_duration_days: 850
+    maximum_duty_fraction: 0.85
+    minimum_power_margin_fraction: 0.05
+    minimum_heat_rejection_margin_fraction: 0.10
+    comparison_cases:
+      - {id: previous_baseline, duration_days: 501.13, thrust_n: 0.18, power_w: 3000, array_area_m2: 100}
+      - {id: larger_array, duration_days: 650, thrust_n: 0.20, power_w: 3333.33, array_area_m2: 130}
+      - {id: short_transfer, duration_days: 501.13, thrust_n: 0.22, power_w: 3666.67, array_area_m2: 132}
+platform:
+  bus_size_mm: [3500, 4200, 2600]
+  wing_panel_span_mm: 5000
+  wing_width_mm: 5000
+  panels_per_wing: 4
+  wing_panel_rows: 2
+  wing_stow_span_along_bus_depth: true
+  dry_mass_allocations_kg:
+    structure_and_interfaces: 285
+    power_and_storage: 220
+    avionics_and_adcs: 100
+    telecommunications: 85
+    cruise_propulsion_and_tank: 100
+    near_surface_propulsion_and_tank: 65
+    thermal_and_harness: 85
+    support_and_fixation: 105  # Includes four anchor assemblies.
+    sample_transfer: 7  # S2 hardware saving reassigned to P1 and receiver.
+    mass_growth_allowance: 105
+  solar_cell_efficiency: 0.30
+  solar_array_derating: 0.82
+  adverse_sun_distance_au: 3.30
+  battery_capacity_wh: 5000
+  usable_discharge_fraction: 0.70
+  battery_discharge_efficiency: 0.95
+  battery_charge_efficiency: 0.90
+  radiator_emissivity: 0.85
+  radiator_temperature_k: 315
+  # Lumped hot-case assumptions applied to the dedicated radiator envelope.
+  radiator_active_fraction: 0.75
+  radiator_absorbed_environment_w_m2: 100
+  solar_wing_detail:
+    panel_areal_mass_kg_m2: 1.4
+    mechanism_mass_per_wing_kg: 20
+    # Provisional equivalent deployed member, not a flight material selection.
+    equivalent_section_mm: [200, 160]
+    material_id: aluminum_7075_t6
+    deployed_transverse_acceleration_m_s2: 0.25
+    root_rotational_stiffness_nm_per_rad: 2000000
+    stowed_launch_acceleration_g: 12
+    hold_downs_per_wing: 4
+    outboard_hinge_axis_above_midplane_mm: 20
+sampling_interface:
+  package_mass_kg: 78  # Includes collection container and drive units.
+  stowed_size_mm: [880, 920, 470]
+  work_envelope_mm: [880, 920, 850]
+  peak_power_w: 720
+  energy_per_cycle_wh: 498.94166666666666
+  cycle_duration_h: 1.5
+  sample_nominal_kg: 1
+  sample_capacity_case_kg: 2
+  interface_force_n: [10, 0, 15]
+  interface_moment_nm: [-3.75, -9.25, 2.5]
+  ground_clearance_mm: 790  # Proposed support geometry
+  stowed_cg_bus_mm: [169.577, -28.91, -1505.59]
+  residue_center_mm: [310, 265, -1520]
+  residue_kg: 19.3
+  feed_per_cycle_kg: 4.05
+sample_return:
+  sample_kg: 5
+  empty_capsule_kg: 20
+  capsule_size_mm: [1090, 1090, 735]
+  # Control mass includes the sample and return reserves, excludes the platform adapter.
+  surface_departure_control_mass_kg: 270
+  vehicle_hardware_excluding_capsule_kg: 125  # Provisional independent carrier allocation.
+  direct_entry:
+    interface_altitude_km: 120
+    capsule_allocations_kg:
+      heat_shield_and_thermal_protection: 16
+      entry_structure_and_separation: 8
+      landing_and_recovery_beacon: 6
+    # Carrier maneuver envelope reserved for a pre-release offset and flyby.
+    carrier_diversion_delta_v_allowance_m_s: 30
+    carrier_diversion_isp_s: 320
+  cruise_isp_s: 1800
+  cruise_correction_allowance_m_s: 200
+  surface_departure_delta_v_allowance_m_s: 250
+  surface_departure_isp_s: 320
+  vehicle_size_mm: [1300, 1400, 1250]
+  mount_mass_kg: 20
+  mount_height_mm: 100
+  mount_y_mm: -1050
+  antenna_y_mm: 1050
+  external_antenna_mass_kg: 20  # Within the existing telecommunications allocation.
+overall_integration:
+  power_verification:
+    # Sensitivities only. Do not apply these losses twice if already in array derating.
+    annual_array_loss: 0.02
+    pointing_offset_deg: 10
+    short_light_h: 1.57
+    comparison_sun_factor: 0.47
+    additional_planning_reserve_wh: 200
+    extra_continuous_w: 5  # unspecified standby/anchoring draw, stress test only
+    reduced_start_fraction: 0.90
+    candidate_s2_voltage_v: 28
+    candidate_s2_limit_a: 30
+    # Hardware evidence is pending. Leave missing ratings null.
+    battery_charge_bus_limit_w: null
+    battery_discharge_bus_limit_w: null
+    bus_output_limit_w: null
+  s2:
+    source: s2
+    # Work and departure require confirmed fixation. Dimensions are CAD reservations.
+    anchor_zone_depth_mm: 180
+    anchor_zone_diameter_mm: 60
+    anchor_design_factor: 1.5
+    p1_mm: [310, -205, -1300]
+    transfer_cg_mm: [522, -431, -52]  # Approx. centroid of the reserved route
+    receiver_mm: [550, -460, 1400]
+    conduit_clear_mm: 40
+    conduit_envelope_mm: 68
+    elbow_radius_mm: 100
+    horizontal_z_mm: -1090
+    receiver_power_allocation_w: 15
+    minimum_clearance_mm: 20
+  equipment_support_screen:
+    material_id: aluminum_7075_t6
+    vertical_load_g: 12
+    lateral_load_g: 8
+    design_factor: 1.5
+    displacement_allocation_mm: 4
+    end_joint_translational_stiffness_n_mm: 20000
+    joint_design:
+      stiffness_margin_fraction: 0.15
+      stiffness_increment_n_mm: 5000
+      modal_elements: 20
+    tank_end_connection:
+      length_mm: 100
+      outer_width_mm: 130
+      outer_height_mm: 140
+      wall_candidates_mm: [8, 12, 16]
+      flange_mm: [16, 210, 220]
+      bolt_grid_half_span_yz_mm: [80, 85]
+      bolt_preload_n: 25000
+      retained_preload_fraction: 0.85
+      contact_friction: 0.25
+      bolt_tensile_area_mm2: 84.3
+      bolt_proof_stress_mpa: 600
+      minimum_wall_stiffness_assumption_n_mm: 50000
+    sections_mm:
+      square: [90, 90]
+      deeper: [81, 100]
+      box_8mm: [110, 120, 8]
+      box_10mm: [110, 120, 10]
+      box_11mm: [110, 120, 11]
+      box_12mm: [110, 120, 12]
+    tank: {span_mm: 1500, pad_spacing_mm: 900, rail_offsets_y_mm: [-380, 380], rail_center_z_mm: -835}
+    return_mount: {span_mm: 1250, pad_spacing_mm: 800, rail_offsets_y_mm: [-400, 400], rail_center_z_mm: 1220}
+  # Equipment group envelopes and lumped mass locations relative to the bus center.
+  wall_and_service_reserve_mm: 100
+  internal_equipment:
+    cruise_propulsion_and_tank: {center_mm: [0, 420, -350], size_mm: [1600, 1250, 1100]}
+    near_surface_propulsion_and_tank: {center_mm: [0, 1480, -550], size_mm: [800, 600, 500]}
+    power_and_storage: {center_mm: [0, -850, -450], size_mm: [1050, 650, 650]}
+    avionics_and_adcs: {center_mm: [0, -400, 650], size_mm: [850, 520, 570]}
+    telecommunications: {center_mm: [0, 850, 780], size_mm: [760, 500, 430]}
+    thermal_and_harness: {center_mm: [0, -1450, 120], size_mm: [800, 420, 450]}
+  sample_storage_center_mm: [310, -205, -1390]
+  cruise_tank:
+    outer_diameter_mm: 1050
+    outer_length_mm: 1450
+    net_internal_diameter_mm: 1000
+    net_internal_length_mm: 1400
+    packaging_capacity_fraction: 0.95
+    xenon_density_assumption_kg_m3: 700
+  earth_downlink:
+    distance_au: 4.30
+    frequency_ghz: 8.40
+    dish_diameter_m: 2.0
+    reflector_geometry:
+      focal_ratio: 0.40
+      reflector_thickness_mm: 8
+      pedestal_height_mm: 40
+      feed_diameter_mm: 90
+      feed_length_mm: 100
+    aperture_efficiency: 0.58
+    pointing_loss_db: 1.0
+    transmit_power_w: 80
+    amplifier_efficiency: 0.40
+    electronics_power_w: 90
+    ground_g_over_t_db_k: 50
+    path_and_implementation_loss_db: 3
+    required_eb_n0_db: 4
+    required_margin_db: 3
+    information_rate_kbps: 14
+    batch_data_mbit: 180
+    contact_allocation_h: 4
+    stored_batches: 2
+    fallback_ground_g_over_t_db_k: 48
+    fallback_information_rate_kbps: 10
+  surface_windows:
+    # Equatorial spherical site, zero Sun and Earth declination. Angles are scenarios.
+    rotation_period_h: 4.196
+    minimum_earth_elevation_deg: 20
+    minimum_solar_elevation_deg: 15
+    earth_sun_hour_angle_offsets_deg: [0, 17.5]
+    recharge_only_sun_factor: 0.58  # Requires favorable array pointing, subject to geometry checks.
+    conservative_recharge_only_sun_factor: 0.40
+    scheduling_horizon_rotations: 40
+  attached_operations:
+    transfer_retention: 0.9
+    transfer_duration_h: 0.25
+    transfer_total_load_w: 450
+    abort:
+      height_at_command_m: 2
+      descent_speed_at_command_m_s: 0.25
+      response_delay_s: 0.5
+      outward_net_acceleration_m_s2: 0.25
+      retreat_speed_m_s: 0.5
+      specific_impulse_s: 220
+      available_thruster_count: 2
+      unit_thrust_allocation_n: 300
+      thrust_axis_offset_deg: 15
+  # +Z points away from the surface. Forces are reactions acting on the spacecraft.
+  contact_screening:
+    friction_coefficient: 0.4
+    tool_force_surface_xy_mm: [50, -250]
+    cases:
+      attached_idle: {effective_gravity_m_s2: 0.09, tool_force_n: [0, 0, 0], tool_couple_nm: [0, 0, 0]}
+      nominal_assumption: {effective_gravity_m_s2: 0.09, tool_force_n: [10, 0, 15], tool_couple_nm: [0, -0.6, 0]}
+      adverse_assumption: {effective_gravity_m_s2: 0.06, tool_force_n: [30, 0, 35], tool_couple_nm: [0, -1.8, 0]}
+modes:
+  cruise_thrust:
+    sun_factor: 1.0
+    platform_loads_w: {avionics: 95, attitude_control: 115, communications: 55, thermal: 85, power_conversion: 50}
+  approach:
+    sun_factor: 0.50
+    platform_loads_w: {avionics: 135, attitude_control: 210, communications: 70, thermal: 110, power_conversion: 75, near_surface_propulsion_electrical: 250}
+  attached_sampling:
+    sun_factor: 0.15
+    platform_loads_w: {avionics: 105, attitude_control: 55, communications: 35, thermal: 95, power_conversion: 60}
+  downlink_recharge:
+    sun_factor: 0.40
+    platform_loads_w: {avionics: 95, attitude_control: 65, communications: 290, thermal: 95, power_conversion: 55}
+  safe_shadow:
+    sun_factor: 0
+    duration_h: 2
+    platform_loads_w: {avionics: 70, attitude_control: 45, communications: 20, thermal: 210, power_conversion: 35}

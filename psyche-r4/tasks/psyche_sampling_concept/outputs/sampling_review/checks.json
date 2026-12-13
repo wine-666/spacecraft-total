@@ -1,0 +1,353 @@
+{
+  "v2": {
+    "geometry": {
+      "launch_stowed": {
+        "placeholder": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -1770.0,
+          -1300.0
+        ],
+        "detail": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -1770.0,
+          -1300.0
+        ],
+        "detail_solids": 37,
+        "other_intersections": [],
+        "ground_z_mm": null
+      },
+      "cruise_deployed": {
+        "placeholder": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -1770.0,
+          -1300.0
+        ],
+        "detail": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -1770.0,
+          -1300.0
+        ],
+        "detail_solids": 37,
+        "other_intersections": [],
+        "ground_z_mm": null
+      },
+      "attached_work": {
+        "placeholder": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -2150.0,
+          -1300.0
+        ],
+        "detail": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -2150.0,
+          -1300.0
+        ],
+        "detail_solids": 37,
+        "other_intersections": [],
+        "ground_z_mm": -2090.0,
+        "below_plane_solids": [
+          [
+            -400.0,
+            -264.0,
+            -310.0,
+            -190.0,
+            -2150.0,
+            -2068.0
+          ],
+          [
+            -400.0,
+            -396.0,
+            -299.5,
+            -200.5,
+            -2146.5,
+            -2087.5
+          ],
+          [
+            -268.0,
+            -264.0,
+            -299.5,
+            -200.5,
+            -2146.5,
+            -2087.5
+          ]
+        ],
+        "return_box": [
+          [
+            -650.0,
+            650.0,
+            -1750.0,
+            -350.0,
+            1400.0,
+            2650.0
+          ]
+        ]
+      }
+    },
+    "probe_hits": [
+      [
+        "internal_equipment",
+        [
+          -800.0,
+          800.0,
+          -205.0,
+          1045.0,
+          -900.0,
+          200.0
+        ],
+        691150.384
+      ],
+      [
+        "internal_equipment",
+        [
+          -425.0,
+          425.0,
+          -660.0,
+          -140.0,
+          365.0,
+          935.0
+        ],
+        716283.125
+      ]
+    ],
+    "435": {
+      "earth_sun_offset_deg": 0,
+      "mode": "conservative_pointing",
+      "recharge_sun_factor": 0.4,
+      "downlink_rate_case": "nominal",
+      "status": "scheduled",
+      "rotations": 22,
+      "reserved_elapsed_h": 92.312,
+      "minimum_usable_wh": 830.3955564738399,
+      "charge_only_rotations": 13
+    },
+    "450": {
+      "earth_sun_offset_deg": 0,
+      "mode": "conservative_pointing",
+      "recharge_sun_factor": 0.4,
+      "downlink_rate_case": "nominal",
+      "status": "scheduled",
+      "rotations": 22,
+      "reserved_elapsed_h": 92.312,
+      "minimum_usable_wh": 810.1226617369953,
+      "charge_only_rotations": 13
+    }
+  },
+  "live": {
+    "geometry": {
+      "launch_stowed": {
+        "placeholder": [
+          -450.0,
+          450.0,
+          -475.0,
+          475.0,
+          -1780.0,
+          -1300.0
+        ],
+        "detail": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -1770.0,
+          -1300.0
+        ],
+        "detail_solids": 37,
+        "other_intersections": [],
+        "ground_z_mm": null
+      },
+      "cruise_deployed": {
+        "placeholder": [
+          -450.0,
+          450.0,
+          -475.0,
+          475.0,
+          -1780.0,
+          -1300.0
+        ],
+        "detail": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -1770.0,
+          -1300.0
+        ],
+        "detail_solids": 37,
+        "other_intersections": [],
+        "ground_z_mm": null
+      },
+      "attached_work": {
+        "placeholder": [
+          -525.0,
+          525.0,
+          -550.0,
+          550.0,
+          -2150.0,
+          -1300.0
+        ],
+        "detail": [
+          -440.0,
+          440.0,
+          -460.0,
+          460.0,
+          -2150.0,
+          -1300.0
+        ],
+        "detail_solids": 37,
+        "other_intersections": [],
+        "ground_z_mm": -2150.0,
+        "below_plane_solids": [],
+        "return_box": [
+          [
+            -650.0,
+            650.0,
+            -1750.0,
+            -350.0,
+            1400.0,
+            2650.0
+          ]
+        ]
+      }
+    },
+    "probe_hits": [
+      [
+        "internal_equipment",
+        [
+          -800.0,
+          800.0,
+          -205.0,
+          1045.0,
+          -900.0,
+          200.0
+        ],
+        691150.384
+      ],
+      [
+        "internal_equipment",
+        [
+          -425.0,
+          425.0,
+          -660.0,
+          -140.0,
+          365.0,
+          935.0
+        ],
+        716283.125
+      ]
+    ],
+    "450": {
+      "earth_sun_offset_deg": 0,
+      "mode": "conservative_pointing",
+      "recharge_sun_factor": 0.4,
+      "downlink_rate_case": "nominal",
+      "status": "scheduled",
+      "rotations": 24,
+      "reserved_elapsed_h": 100.704,
+      "minimum_usable_wh": 822.7850342902734,
+      "charge_only_rotations": 15
+    }
+  },
+  "current_functions_with_v2_yaml": {
+    "separation": {
+      "mass_kg": 2018.1911960113644,
+      "cg_mm": [
+        0.0,
+        10.89658389605066,
+        32.98238547034652
+      ],
+      "mass_residual_kg": 0.0,
+      "near_surface_propellant_kg": 20
+    },
+    "after_cruise": {
+      "mass_kg": 1504.931233087867,
+      "cg_mm": [
+        0.0,
+        -128.6289967848372,
+        163.59933370361225
+      ],
+      "mass_residual_kg": 0.0,
+      "near_surface_propellant_kg": 20
+    },
+    "attached_empty": {
+      "mass_kg": 1504.931233087867,
+      "cg_mm": [
+        0.0,
+        -128.6289967848372,
+        140.92387900527282
+      ],
+      "mass_residual_kg": 0.0,
+      "near_surface_propellant_kg": 20
+    },
+    "after_sampling_nominal": {
+      "mass_kg": 1505.931233087867,
+      "cg_mm": [
+        0.20585269313018648,
+        -128.67971025802717,
+        139.90728286504526
+      ],
+      "mass_residual_kg": 0.0,
+      "near_surface_propellant_kg": 20
+    },
+    "after_sampling_capacity_case": {
+      "mass_kg": 1506.931233087867,
+      "cg_mm": [
+        0.4114321784475541,
+        -128.73035642426635,
+        138.89203595180018
+      ],
+      "mass_residual_kg": 0.0,
+      "near_surface_propellant_kg": 20
+    },
+    "loaded_return_attached": {
+      "mass_kg": 1509.931233087867,
+      "cg_mm": [
+        0.0,
+        -131.68003309372565,
+        147.1628257854574
+      ],
+      "mass_residual_kg": 0.0,
+      "near_surface_propellant_kg": 20
+    },
+    "platform_after_return_release": {
+      "mass_kg": 1290.0,
+      "cg_mm": [
+        0.0,
+        24.88372093023256,
+        -172.98837209302326
+      ],
+      "mass_residual_kg": 0.0,
+      "near_surface_propellant_kg": 20
+    }
+  },
+  "worst": {
+    "cut": 18,
+    "mode": "jam",
+    "stage": "attached_empty",
+    "point_mm": [
+      -400.0,
+      250.0,
+      -810.0
+    ],
+    "excess_n": 5.119100507620491,
+    "tension_n": 0.0
+  },
+  "energy_wh_per_cycle": 1132.0249999999999
+}

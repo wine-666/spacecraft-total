@@ -1,0 +1,43 @@
+interface_version: v1
+provider_revision: R4 R20_direct_2031_1000_01 V5.2 partial
+model_and_ephemeris: GMAT R2026a + JPL Horizons. See notes.md
+time_scale_and_epoch: TDB, 2031-11-04T22:55:40.028
+position_frame_and_origin: Sun MJ2000Ec
+attachments:
+  outbound_ephemeris_file: outbound.csv
+  thrust_power_and_propellant_history_file: outbound.csv
+  earth_sun_and_site_window_file: null
+  return_trajectory_file: null
+  column_definitions_and_units_file: notes.md
+outbound:
+  launch_window: null
+  c3_km2_s2: 43.16
+  allowed_separation_mass_kg: null
+  duration_days: 1000
+  cruise_consumption_excluding_reserve_kg: 526.6079244490027
+  recommended_reserve_kg: 15
+  thrust_n: 0.15
+  specific_impulse_s: 1800
+  full_thrust_electrical_w: 2500
+  peak_sun_distance_au: 3.1230637822962026
+  arrival_state_km_and_km_s:
+  - 276226870.60678405
+  - -297510031.47030705
+  - 6413115.116707578
+  - 12.07094321769735
+  - 14.258222070503347
+  - -0.9974272445252526
+site_and_approach:
+  site_coordinates_and_reference_frame: null
+  effective_gravity_m_s2: null
+  approach_and_abort_boundary: null
+  propellant_allocation_kg: 20
+return:
+  surface_departure_delta_v_m_s: null
+  cruise_and_correction_delta_v_m_s: null
+  diversion_delta_v_m_s: null
+  propellant_by_stage_kg: null
+  entry_interface_epoch_and_state_km_and_km_s: null
+  entry_flight_path_angle_deg: null
+  allowed_entry_corridor_and_recovery_region: null
+  separation_and_flyby_constraints: null

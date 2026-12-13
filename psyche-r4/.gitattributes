@@ -1,0 +1,8 @@
+* -text
+*.npz binary
+*.pdf binary
+*.png binary
+*.frd binary
+*.dat binary
+*.step binary
+*.thf binary

@@ -1,0 +1,24 @@
+BOUND (21607, 11) [ 0.00000000e+00  3.15606594e-05 -2.01910734e-05  6.70552254e-08
+  3.93995947e-12  6.00408612e-12  7.54951657e-14  0.00000000e+00]
+
+Interpreting scripts from the file.
+***** file: ./escape.script
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Successfully interpreted the script
+Running mission...
+Successfully set Planetary Source to use: DE405
+Successfully set Planetary Source to use: DE405
+Kernel D:/GMAT/bin/../data/planetary_ephem/spk/DE405AllPlanets.bsp has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEPlanetaryConstantsKernel.tpc has been loaded.
+Kernel D:\GMAT\bin\..\data\time\SPICELeapSecondKernel.tls has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthPredictedKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICEEarthCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\earth_latest_high_prec.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaCurrentKernel.bpc has been loaded.
+Kernel D:\GMAT\bin\..\data\planetary_coeff\SPICELunaFrameKernel.tf has been loaded.
+
+Mission run completed.
+===> Total Run Time: 14.491 seconds
+
+========================================

@@ -1,0 +1,272 @@
+{
+  "case_id": "R20_direct_2031_1000_01",
+  "time_scale": "TDB",
+  "freeze": false,
+  "settings": {
+    "case_id": "R20_direct_2031_1000_01",
+    "separation_wh": 3500,
+    "unusable_xe_kg_for_screen": 0,
+    "screen_touchdown_wh": 2500,
+    "screen_extra_load_w": 0,
+    "platform_engine_limits": {
+      "continuous_h": null,
+      "cumulative_h": null
+    },
+    "phases": {
+      "capture": null,
+      "descent": null,
+      "anchor": null,
+      "sampling": null,
+      "wait": null,
+      "ascent": null,
+      "return_cruise": null,
+      "earth_approach": null,
+      "entry": null,
+      "recovery": null,
+      "flyby": null
+    }
+  },
+  "status": "partial",
+  "launch_window": null,
+  "launcher_capacity_kg": null,
+  "outbound": {
+    "start_tdb": "2031-11-04T22:55:40.028",
+    "end_tdb": "2034-07-31T22:55:40.028",
+    "start_rv": [
+      110463231.08556308,
+      99024467.95825599,
+      -7296.947997532785,
+      -32.72687459534298,
+      24.796356823828777,
+      -0.638263503880065
+    ],
+    "end_rv": [
+      276226870.60678405,
+      -297510031.47030705,
+      6413115.116707578,
+      12.07094321769735,
+      14.258222070503347,
+      -0.9974272445252526
+    ],
+    "frame": "Sun/J2000Ec",
+    "end_array_normal": [
+      -0.6803233039032538,
+      0.7327419201094528,
+      -0.015794957438160423
+    ],
+    "duration_h": 24000.0,
+    "mass_start_kg": 2085.336021,
+    "mass_end_kg": 1558.7280965509974,
+    "engine": {
+      "on_s": 61971115.229,
+      "continuous_s": 0.0,
+      "longest_s": 61200000.0,
+      "starts": 3,
+      "impulse_ns": 9295667.284350004,
+      "throughput_kg": 526.6079244611216
+    },
+    "peak_w": 2900.0,
+    "start_usable_wh": 3500,
+    "min_usable_wh": 3500,
+    "end_usable_wh": 3500.0,
+    "generated_wh": 166102868.61959645,
+    "demand_wh": 52635496.686806664,
+    "thrust_power_margin_w": 387.6658107502335,
+    "duty": 0.7172582781134259,
+    "intervals": [
+      {
+        "start_tdb": "2031-11-04T22:55:40.028",
+        "thrusting": false,
+        "duration_h": 4246.243783611108,
+        "initial_kg": 2085.336021,
+        "generated_wh": 82416210.33106473,
+        "demand_wh": 1698497.513444466,
+        "end_tdb": "2032-04-29T21:10:17.649",
+        "final_kg": 2085.3360209996695
+      },
+      {
+        "start_tdb": "2032-04-29T21:10:17.649",
+        "thrusting": true,
+        "duration_h": 78.28823333333334,
+        "initial_kg": 2085.3360209996695,
+        "generated_wh": 660792.8418202498,
+        "demand_wh": 227035.87666666668,
+        "end_tdb": "2032-05-03T03:27:35.289",
+        "final_kg": 2082.9410675795893
+      },
+      {
+        "start_tdb": "2032-05-03T03:27:35.289",
+        "thrusting": false,
+        "duration_h": 75.46798305555555,
+        "initial_kg": 2082.9410675795893,
+        "generated_wh": 624856.4043016548,
+        "demand_wh": 30187.19322222222,
+        "end_tdb": "2032-05-06T06:55:40.028",
+        "final_kg": 2082.9410675792406
+      },
+      {
+        "start_tdb": "2032-05-06T06:55:40.028",
+        "thrusting": true,
+        "duration_h": 17000.000000000226,
+        "initial_kg": 2082.9410675792406,
+        "generated_wh": 71196506.40641893,
+        "demand_wh": 49300000.000000626,
+        "end_tdb": "2034-04-14T14:55:40.028",
+        "final_kg": 1562.8857989628607
+      },
+      {
+        "start_tdb": "2034-04-14T14:55:40.028",
+        "thrusting": false,
+        "duration_h": 32.044779444444444,
+        "initial_kg": 1562.8857989628607,
+        "generated_wh": 130898.41549598148,
+        "demand_wh": 12817.91177777778,
+        "end_tdb": "2034-04-15T22:58:21.234",
+        "final_kg": 1562.8857989611613
+      },
+      {
+        "start_tdb": "2034-04-15T22:58:21.234",
+        "thrusting": true,
+        "duration_h": 135.9104413888889,
+        "initial_kg": 1562.8857989611613,
+        "generated_wh": 557027.8085389396,
+        "demand_wh": 394140.2800277778,
+        "end_tdb": "2034-04-21T14:52:58.823",
+        "final_kg": 1558.7280965509974
+      },
+      {
+        "start_tdb": "2034-04-21T14:52:58.823",
+        "thrusting": false,
+        "duration_h": 2432.0447791666656,
+        "initial_kg": 1558.7280965509974,
+        "generated_wh": 10516576.411955785,
+        "demand_wh": 972817.9116666659,
+        "end_tdb": "2034-07-31T22:55:40.028",
+        "final_kg": 1558.7280965509974
+      }
+    ]
+  },
+  "capture_input": {
+    "epoch_tdb": "2034-07-31T22:55:40.028",
+    "rv": [
+      276226870.60678405,
+      -297510031.47030705,
+      6413115.116707578,
+      12.07094321769735,
+      14.258222070503347,
+      -0.9974272445252526
+    ],
+    "frame": "Sun/J2000Ec",
+    "vehicle": "stack",
+    "config": "远距交接",
+    "mass_kg": 1558.7280965509974,
+    "xe_kg": 18.728096550997293,
+    "chemical_kg": 20,
+    "return_prop_kg": 90.00000000000001,
+    "sample_kg": 0.0,
+    "residue_kg": 0.0,
+    "cycles": 0,
+    "usable_wh": 3500.0,
+    "battery": {
+      "battery_capacity_wh": 3500,
+      "usable_discharge_fraction": 1.0,
+      "battery_charge_efficiency": 0.9,
+      "battery_discharge_efficiency": 0.95,
+      "floor_wh": 800
+    },
+    "array_normal": [
+      -0.6803233039032538,
+      0.7327419201094528,
+      -0.015794957438160423
+    ],
+    "attitude_q": null,
+    "engines": {
+      "xe": {
+        "on_s": 61971115.229,
+        "continuous_s": 0.0,
+        "longest_s": 61200000.0,
+        "starts": 3,
+        "impulse_ns": 9295667.284350004,
+        "throughput_kg": 526.6079244611216
+      }
+    }
+  },
+  "phases": {
+    "capture": {
+      "status": "missing",
+      "end": null,
+      "requested_input": {
+        "epoch_tdb": "2034-07-31T22:55:40.028",
+        "frame": "Sun/J2000Ec",
+        "rv": [
+          276226870.60678405,
+          -297510031.47030705,
+          6413115.116707578,
+          12.07094321769735,
+          14.258222070503347,
+          -0.9974272445252526
+        ],
+        "mass_kg": 1558.7280965509974,
+        "usable_wh": 3500.0
+      }
+    },
+    "descent": {
+      "status": "blocked",
+      "end": null
+    },
+    "anchor": {
+      "status": "blocked",
+      "end": null
+    },
+    "sampling": {
+      "status": "blocked",
+      "end": null
+    },
+    "wait": {
+      "status": "blocked",
+      "end": null
+    },
+    "ascent": {
+      "status": "blocked",
+      "end": null
+    },
+    "return_cruise": {
+      "status": "blocked",
+      "end": null
+    },
+    "earth_approach": {
+      "status": "blocked",
+      "end": null
+    },
+    "entry": {
+      "status": "blocked",
+      "end": null
+    },
+    "recovery": {
+      "status": "blocked",
+      "end": null
+    },
+    "flyby": {
+      "status": "blocked",
+      "end": null
+    }
+  },
+  "engine_checks": {
+    "continuous_h": {
+      "required_h": 17000.0,
+      "limit_h": null,
+      "within_limit": null
+    },
+    "cumulative_h": {
+      "required_h": 17214.19867472222,
+      "limit_h": null,
+      "within_limit": null
+    }
+  },
+  "remaining_xe_above_reserves_kg": 3.728096550997293,
+  "source_sha256": {
+    "mission_candidate.json": "9147d14b8765efa5cc944be3864badc87000a2a7cec19454645a9d7ddc1cb463",
+    "screens_only.json": "b65e074a9815796ee6398d5d61bbd997845acb76ff041f690ef2df111559fafa",
+    "source_sha256.csv": "68bd633665bf8372d9ae3234d1505bd525913b32ed712cf13414d6010611a9da"
+  }
+}

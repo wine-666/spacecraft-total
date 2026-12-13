@@ -1,0 +1,37 @@
+registry:
+  schema_version: '1.0'
+  records:
+  - id: integration.simulation
+    aliases:
+    - simulation
+    category: integration
+    path: configs/simulation.yaml
+    required_root_keys:
+    - simulation
+    - orbit_numerical
+    - structure_screening
+    - structure_joint_screening
+    - backends
+    frozen_interface_id: simulation_backend_contract
+  - id: integration.materials
+    aliases:
+    - materials
+    category: integration
+    path: configs/materials.yaml
+    required_root_keys:
+    - materials
+    frozen_interface_id: material_property_contract
+  - id: integration.celestial_bodies
+    aliases:
+    - celestial_bodies
+    category: integration
+    path: configs/celestial_bodies.yaml
+    required_root_keys:
+    - celestial_bodies
+  - id: validation.release_freeze
+    aliases:
+    - release_freeze
+    category: validation
+    path: configs/release_freeze.yaml
+    required_root_keys:
+    - release

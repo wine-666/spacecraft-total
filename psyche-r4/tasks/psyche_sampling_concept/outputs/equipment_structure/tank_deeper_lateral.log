@@ -1,0 +1,167 @@
+
+************************************************************
+
+CalculiX Version 2.22, Copyright(C) 1998-2024 Guido Dhondt
+CalculiX comes with ABSOLUTELY NO WARRANTY. This is free
+software, and you are welcome to redistribute it under
+certain conditions, see gpl.htm
+
+************************************************************
+
+You are using an executable made on Sun Aug  4 19:44:24     2024
+
+  The numbers below are estimated upper bounds
+
+  number of:
+
+   nodes:         1101
+   elements:           20
+   one-dimensional elements:           20
+   two-dimensional elements:            0
+   integration points per element:            8
+   degrees of freedom per node:            3
+   layers per element:            2
+
+   distributed facial loads:            0
+   distributed volumetric loads:            0
+   concentrated loads:          189
+   single point constraints:         1494
+   multiple point constraints:         2401
+   terms in all multiple point constraints:        15361
+   tie constraints:            0
+   dependent nodes tied by cyclic constraints:            0
+   dependent nodes in pre-tension constraints:            0
+
+   sets:            2
+   terms in all sets:           62
+
+   materials:            1
+   constants per material and temperature:            2
+   temperature points per material:            1
+   plastic data points per material:            0
+
+   orientations:            0
+   amplitudes:            2
+   data points in all amplitudes:            2
+   print requests:            1
+   transformations:            0
+   property cards:            0
+
+
+ STEP            1
+
+ Static analysis was selected
+
+ Decascading the MPC's
+
+ Determining the structure of the matrix:
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 426
+ number of nonzero lower triangular matrix elements
+ 9121
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+Not reusing csc.
++-------------------------------------------------+
++     PaStiX : Parallel Sparse matriX package     +
++-------------------------------------------------+
+  Version:                                   6.0.1
+  Schedulers:
+    sequential:                            Enabled
+    thread static:                         Started
+    thread dynamic:                       Disabled
+    PaRSEC:                               Disabled
+    StarPU:                               Disabled
+  Number of MPI processes:                       1
+  Number of threads per process:                 1
+  Number of GPUs:                                0
+  MPI communication support:              Disabled
+  Distribution level:                     2D( 128)
+  Blocking size (min/max):             1024 / 2048
+
+  Matrix type:  General
+  Arithmetic:   Float
+  Format:       CSC
+  N:            426
+  nnz:          18668
+
++-------------------------------------------------+
+  Ordering step :
+    Ordering method is: Scotch
+    Time to compute ordering:              0.0015 
++-------------------------------------------------+
+  Symbolic factorization step:
+    Symbol factorization using: Fax Direct
+    Number of nonzeroes in L structure:       9121
+    Fill-in of L:                         0.488590
+    Time to compute symbol matrix:        0.0001 
++-------------------------------------------------+
+  Reordering step:
+    Split level:                                 0
+    Stoping criteria:                           -1
+    Time for reordering:                  0.0002 
++-------------------------------------------------+
+  Analyse step:
+    Number of non-zeroes in blocked L:       18242
+    Fill-in:                              0.977180
+    Number of operations in full-rank LU   :    440.08 KFlops
+    Prediction:
+      Model:                             AMD 6180  MKL
+      Time to factorize:                  0.0011 
+    Time for analyze:                     0.0001 
++-------------------------------------------------+
+  Factorization step:
+    Factorization used: LU
+    Time to initialize internal csc:      0.0035 
+    Time to initialize coeftab:           0.0001 
+    Time to factorize:                    0.0002  ( 2.40 GFlop/s)
+    Number of operations:                      440.08 KFlops
+    Number of static pivots:                     0
+    Time to solve:                        0.0001 
+    - iteration 1 :
+         total iteration time                   5.7e-05 
+         error                                  2.6636e-05
+    - iteration 2 :
+         total iteration time                   4.51e-05 
+         error                                  3.0436e-08
+    - iteration 3 :
+         total iteration time                   4.7e-05 
+         error                                  4.2198e-11
+    - iteration 4 :
+         total iteration time                   5.7e-05 
+         error                                  7.6236e-15
+    Time for refinement:                  0.0003 
+    - iteration 1 :
+         total iteration time                   4.39e-05 
+         error                                  7.0239e-15
+    Time for refinement:                  0.0001 
+________________________________________
+
+CSC Conversion Time: 0.001465
+Init Time: 0.004936
+Factorize Time: 0.003793
+Solve Time: 0.000770
+Clean up Time: 0.000000
+---------------------------------
+Sum: 0.010963
+
+Total PaStiX Time: 0.010963
+CCX without PaStiX Time: 0.030630
+Share of PaStiX Time: 0.263588
+Total Time: 0.041593
+Reusability: 0 : 1 
+________________________________________
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+
+ Job finished
+
+________________________________________
+
+Total CalculiX Time: 0.048915
+________________________________________

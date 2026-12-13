@@ -1,0 +1,25 @@
+celestial_bodies:
+  earth:
+    radius_km: 6378.137
+    mu_km3_s2: 398600.4418
+    rotation_period_min: 1436.068
+    minimum_concept_orbit_altitude_km: 160.0
+    gmat_body_name: Earth
+    gmat_coordinate_system: EarthMJ2000Eq
+    gmat_create_coordinate_system: false
+  moon:
+    radius_km: 1737.4
+    mu_km3_s2: 4902.8001
+    rotation_period_min: 39343.2
+    minimum_concept_orbit_altitude_km: 20.0
+    gmat_body_name: Luna
+    gmat_coordinate_system: LunaMJ2000Eq
+    gmat_create_coordinate_system: true
+  mars:
+    radius_km: 3396.19
+    mu_km3_s2: 42828.375214
+    rotation_period_min: 1477.55
+    minimum_concept_orbit_altitude_km: 100.0
+    gmat_body_name: Mars
+    gmat_coordinate_system: MarsMJ2000Eq
+    gmat_create_coordinate_system: true

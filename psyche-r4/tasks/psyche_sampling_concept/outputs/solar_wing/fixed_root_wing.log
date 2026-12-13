@@ -1,0 +1,279 @@
+
+************************************************************
+
+CalculiX Version 2.22, Copyright(C) 1998-2024 Guido Dhondt
+CalculiX comes with ABSOLUTELY NO WARRANTY. This is free
+software, and you are welcome to redistribute it under
+certain conditions, see gpl.htm
+
+************************************************************
+
+You are using an executable made on Sun Aug  4 19:44:24     2024
+
+  The numbers below are estimated upper bounds
+
+  number of:
+
+   nodes:         1101
+   elements:           20
+   one-dimensional elements:           20
+   two-dimensional elements:            0
+   integration points per element:            8
+   degrees of freedom per node:            3
+   layers per element:            2
+
+   distributed facial loads:            0
+   distributed volumetric loads:            0
+   concentrated loads:          180
+   single point constraints:         1494
+   multiple point constraints:         2401
+   terms in all multiple point constraints:        15361
+   tie constraints:            0
+   dependent nodes tied by cyclic constraints:            0
+   dependent nodes in pre-tension constraints:            0
+
+   sets:            2
+   terms in all sets:           62
+
+   materials:            1
+   constants per material and temperature:            2
+   temperature points per material:            1
+   plastic data points per material:            0
+
+   orientations:            0
+   amplitudes:            2
+   data points in all amplitudes:            2
+   print requests:            1
+   transformations:            0
+   property cards:            0
+
+
+ STEP            1
+
+ Static analysis was selected
+
+ Decascading the MPC's
+
+ Determining the structure of the matrix:
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 426
+ number of nonzero lower triangular matrix elements
+ 9129
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+Not reusing csc.
++-------------------------------------------------+
++     PaStiX : Parallel Sparse matriX package     +
++-------------------------------------------------+
+  Version:                                   6.0.1
+  Schedulers:
+    sequential:                            Enabled
+    thread static:                         Started
+    thread dynamic:                       Disabled
+    PaRSEC:                               Disabled
+    StarPU:                               Disabled
+  Number of MPI processes:                       1
+  Number of threads per process:                 1
+  Number of GPUs:                                0
+  MPI communication support:              Disabled
+  Distribution level:                     2D( 128)
+  Blocking size (min/max):             1024 / 2048
+
+  Matrix type:  General
+  Arithmetic:   Float
+  Format:       CSC
+  N:            426
+  nnz:          18684
+
++-------------------------------------------------+
+  Ordering step :
+    Ordering method is: Scotch
+    Time to compute ordering:              0.0016 
++-------------------------------------------------+
+  Symbolic factorization step:
+    Symbol factorization using: Fax Direct
+    Number of nonzeroes in L structure:       9129
+    Fill-in of L:                         0.488600
+    Time to compute symbol matrix:        0.0001 
++-------------------------------------------------+
+  Reordering step:
+    Split level:                                 0
+    Stoping criteria:                           -1
+    Time for reordering:                  0.0002 
++-------------------------------------------------+
+  Analyse step:
+    Number of non-zeroes in blocked L:       18258
+    Fill-in:                              0.977200
+    Number of operations in full-rank LU   :    441.01 KFlops
+    Prediction:
+      Model:                             AMD 6180  MKL
+      Time to factorize:                  0.0011 
+    Time for analyze:                     0.0001 
++-------------------------------------------------+
+  Factorization step:
+    Factorization used: LU
+    Time to initialize internal csc:      0.0032 
+    Time to initialize coeftab:           0.0001 
+    Time to factorize:                    0.0002  ( 2.29 GFlop/s)
+    Number of operations:                      441.01 KFlops
+    Number of static pivots:                     0
+    Time to solve:                        0.0001 
+    - iteration 1 :
+         total iteration time                   3.6e-05 
+         error                                  32.158
+    - iteration 2 :
+         total iteration time                   2.88e-05 
+         error                                  19.851
+    - iteration 3 :
+         total iteration time                   2.91e-05 
+         error                                  8.2672
+    - iteration 4 :
+         total iteration time                   2.91e-05 
+         error                                  2.357
+    - iteration 5 :
+         total iteration time                   2.81e-05 
+         error                                  0.67961
+    - iteration 6 :
+         total iteration time                   3.72e-05 
+         error                                  0.019881
+    - iteration 7 :
+         total iteration time                   3.19e-05 
+         error                                  0.0027024
+    - iteration 8 :
+         total iteration time                   3.1e-05 
+         error                                  0.00021345
+    - iteration 9 :
+         total iteration time                   3.22e-05 
+         error                                  4.1632e-05
+    - iteration 10 :
+         total iteration time                   3.22e-05 
+         error                                  1.345e-05
+    - iteration 11 :
+         total iteration time                   3.1e-05 
+         error                                  5.4927e-06
+    - iteration 12 :
+         total iteration time                   3.19e-05 
+         error                                  1.0908e-06
+    - iteration 13 :
+         total iteration time                   3.41e-05 
+         error                                  3.7508e-07
+    - iteration 14 :
+         total iteration time                   3.41e-05 
+         error                                  6.4153e-08
+    - iteration 15 :
+         total iteration time                   3.39e-05 
+         error                                  6.8129e-09
+    - iteration 16 :
+         total iteration time                   3.29e-05 
+         error                                  6.525e-10
+    - iteration 17 :
+         total iteration time                   3.89e-05 
+         error                                  1.258e-10
+    - iteration 18 :
+         total iteration time                   3.5e-05 
+         error                                  1.9736e-11
+    - iteration 19 :
+         total iteration time                   3.5e-05 
+         error                                  4.5415e-12
+    - iteration 20 :
+         total iteration time                   3.5e-05 
+         error                                  2.057e-12
+    - iteration 21 :
+         total iteration time                   4.89e-05 
+         error                                  8.1855e-13
+    Time for refinement:                  0.0008 
+    - iteration 1 :
+         total iteration time                   3.79e-05 
+         error                                  1.0832e-07
+    - iteration 2 :
+         total iteration time                   3.7e-05 
+         error                                  1.0832e-07
+    - iteration 3 :
+         total iteration time                   3.79e-05 
+         error                                  1.0029e-07
+    - iteration 4 :
+         total iteration time                   3.79e-05 
+         error                                  5.3331e-08
+    - iteration 5 :
+         total iteration time                   3.81e-05 
+         error                                  8.8004e-09
+    - iteration 6 :
+         total iteration time                   4.01e-05 
+         error                                  2.9221e-09
+    - iteration 7 :
+         total iteration time                   3.98e-05 
+         error                                  1.3995e-10
+    - iteration 8 :
+         total iteration time                   4.1e-05 
+         error                                  2.0338e-11
+    - iteration 9 :
+         total iteration time                   4.1e-05 
+         error                                  1.5633e-11
+    - iteration 10 :
+         total iteration time                   4.29e-05 
+         error                                  9.1059e-12
+    - iteration 11 :
+         total iteration time                   4.29e-05 
+         error                                  6.1354e-13
+    Time for refinement:                  0.0005 
+________________________________________
+
+CSC Conversion Time: 0.001475
+Init Time: 0.006679
+Factorize Time: 0.003514
+Solve Time: 0.001627
+Clean up Time: 0.000000
+---------------------------------
+Sum: 0.013295
+
+Total PaStiX Time: 0.013295
+CCX without PaStiX Time: 0.036321
+Share of PaStiX Time: 0.267962
+Total Time: 0.049616
+Reusability: 0 : 1 
+________________________________________
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+
+ STEP            2
+
+ Frequency analysis was selected
+
+ Determining the structure of the matrix:
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 426
+ number of nonzero lower triangular matrix elements
+ 9129
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric pardiso solver
+ number of threads = 1
+
+ Calculating the eigenvalues and the eigenmodes
+
+U^T*M*U=1.000000 for eigenmode 1
+U^T*M*U=1.000000 for eigenmode 2
+U^T*M*U=1.000000 for eigenmode 3
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+
+ Job finished
+
+________________________________________
+
+Total CalculiX Time: 0.205144
+________________________________________
