@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": "working.step",
+  "view": {
+    "viewDirection": [
+      -0.02667268856545084,
+      -0.9894722445186289,
+      0.14224361149787135
+    ],
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "orthographic": false,
+    "displayMode": "shaded",
+    "clip": null
+  },
+  "collapsedPanels": [
+    "advanced-group"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": "stowed.step",
+  "view": {
+    "viewDirection": [
+      0.030043946484932377,
+      0.9787785150745967,
+      -0.20270663459289642
+    ],
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "orthographic": false,
+    "displayMode": "shaded",
+    "clip": null
+  },
+  "collapsedPanels": [
+    "advanced-group"
+  ]
+}

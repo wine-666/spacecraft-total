@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": "sweep.step",
+  "view": {
+    "viewDirection": [
+      -0.9277724116915275,
+      0.23845825444786486,
+      0.2870122174921555
+    ],
+    "cameraUp": [
+      0,
+      1,
+      0
+    ],
+    "orthographic": false,
+    "displayMode": "shaded",
+    "clip": null
+  },
+  "collapsedPanels": [
+    "advanced-group"
+  ]
+}
