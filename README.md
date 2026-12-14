@@ -11,6 +11,7 @@
 |从哪里看实物布局|[开舱总装 STEP](psyche-r4/tasks/psyche_sampling_concept/mechanics_R4/cruise_open_bus.step) · [锚定作业 STEP](psyche-r4/tasks/psyche_sampling_concept/outputs/cad/attached_work.step)|
 |仿真软件、输入、假设和复算|[仿真与复算](psyche-r4/05_仿真接口与复算.md) · [发射态模态](psyche-r4/tasks/psyche_sampling_concept/launch_modes_R4/发射收拢态模态复核.md) · [巡航态模态](psyche-r4/tasks/psyche_sampling_concept/mechanics_R4/力学仿真与建模优化报告.md)|
 |轨道与采矿对接|[轨道候选和阶段边界](psyche-r4/tasks/psyche_sampling_concept/mission_merge_v5_2/总体收拢报告.md) · [S2 采选详细说明](psyche-r4/tasks/psyche_sampling_concept/inputs/s2/灵神星S2采样方案详细说明.md) · [原理图](S2采选装置工作原理图.png)|
+|轨道设计组|[去程轨迹、着陆与返航试算、代码及复算说明](orbit-design/README.md)|
 |再入回收专业组|[返回舱设计、代码与计算数据](return-capsule/README.md)|
 
 ## 协作时先核对两项差异

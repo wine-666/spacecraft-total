@@ -1,0 +1,46 @@
+baseline_revision: R4
+orbit_inputs_sha256: 47767231bc7893ca8728f0a84cf6103d1c87406aca3cd2fc19f72e7aa53fe018
+case_id: R20_direct_2031_1000_01
+departure:
+  separation_mass_kg: 2085.336021
+  xenon_loaded_kg: 545.336021
+  xenon_reserve_kg: 15
+  xenon_unusable_kg: null
+  xenon_after_rendezvous_used_kg: null
+  other_xenon_remaining_kg: null
+  near_surface_chemical_loaded_kg: 20
+  engine_on_time_s: 61971115.227814
+  minimum_generation_while_thrusting_w: 3432.6658107502335
+  launch_utc: null
+  separation_tdb: '2031-11-04T22:55:40.028'
+  rendezvous_tdb: '2034-07-31T22:55:40.028'
+  separation_utc: '2031-11-04T22:54:30.844Z'
+surface:
+  touchdown_tdb: null
+  touchdown_usable_wh: null
+  first_cycle_start_usable_wh: null
+  minimum_usable_wh: null
+  completed_cycles: null
+  data_sent_mbit: null
+  work_and_downlink_h: null
+  wait_to_departure_h: null
+independent_return:
+  departure_tdb: null
+  departure_mass_kg: null
+  propellant_loaded_kg: null
+  propellant_remaining_kg: null
+  cruise_duration_days: null
+  required_thrust_n: null
+  required_peak_bus_w: null
+  required_solar_area_m2: null
+  required_usable_battery_wh: null
+  capsule_separation_tdb: null
+  capsule_with_sample_kg: null
+  entry_utc: null
+  carrier_flyby_altitude_km: null
+files:
+  phase_budget: phase_budget.csv
+  approach: null
+  abort: null
+  carrier: null
+  capsule: null

@@ -1,0 +1,5 @@
+*.csv -text
+*.json -text
+*.txt -text
+*.npz binary
+*.png binary

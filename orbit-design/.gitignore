@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+code/V52/reply/
+code/V52/replay*.csv
+code/V52/earth_track.txt
